@@ -4,7 +4,7 @@ slug: "north-cornwall-christmas-tractor-run-2026"
 date: "2026-11-29T09:00:00+00:00"
 author: "ruth"
 excerpt: "A new Cornish tradition: the North Cornwall Christmas Tractor Run lights up the lanes on 5 December 2026. Here's where to watch it near Bude, and how to join in."
-feature_image: "/images/blog/pre-christmas-celebrations-bude/festive-light-trail.webp"
+feature_image: "/images/blog/north-cornwall-christmas-tractor-run-2026/tractor-run-lights.webp"
 source_url: "https://woodlandsmanorfarm.co.uk/north-cornwall-christmas-tractor-run-2026/"
 category: "What's on"
 faqs:
