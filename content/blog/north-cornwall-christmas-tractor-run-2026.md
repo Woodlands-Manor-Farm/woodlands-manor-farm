@@ -1,11 +1,11 @@
 ---
-title: "Christmas Tractor Runs in Cornwall 2026: A New Festive Tradition"
-slug: "christmas-tractor-runs-cornwall-2026"
+title: "North Cornwall Christmas Tractor Run 2026"
+slug: "north-cornwall-christmas-tractor-run-2026"
 date: "2026-11-29T09:00:00+00:00"
 author: "ruth"
-excerpt: "Christmas tractor runs are a lovely new Cornish festive tradition. Here's what they are, why farmers love them, and where to see one near Bude in 2026."
+excerpt: "A new Cornish tradition: the North Cornwall Christmas Tractor Run lights up the lanes on 5 December 2026. Here's where to watch it near Bude, and how to join in."
 feature_image: "/images/blog/pre-christmas-celebrations-bude/festive-light-trail.webp"
-source_url: "https://woodlandsmanorfarm.co.uk/christmas-tractor-runs-cornwall-2026/"
+source_url: "https://woodlandsmanorfarm.co.uk/north-cornwall-christmas-tractor-run-2026/"
 category: "What's on"
 faqs:
   - q: "What is a Christmas tractor run?"
@@ -15,14 +15,14 @@ faqs:
   - q: "Are Christmas tractor runs free to watch?"
     a: "Yes, they are free to watch from the roadside. Most runs collect donations for local charities as they pass, so it is worth taking some change along."
   - q: "Where can I see a tractor run near Bude?"
-    a: "The North Cornwall Christmas Tractor Run on 5 December is the closest, with more runs across Cornwall and just over the Devon border through December. We will add confirmed Bude and Holsworthy dates here as soon as we have them."
+    a: "The North Cornwall Charity Christmas Tractor Run on Saturday 5 December is the closest to Bude, around Hallworthy and the North Cornwall villages, a short drive away. There are more runs across Cornwall and over the Devon border through December too."
   - q: "Why do farmers hold tractor runs at Christmas?"
     a: "They bring the farming community together for some festive cheer during the darkest, busiest weeks of winter, give families a magical evening out, and raise money for good causes at the same time."
 ---
 
-There is something wonderful about a line of tractors, strung with fairy lights and tinsel, rumbling through the Cornish lanes on a dark December evening. Christmas tractor runs have quietly become one of the countryside's loveliest new festive traditions, and they are popping up right across Cornwall and Devon in the run-up to Christmas 2026.
+There is something wonderful about a line of tractors, strung with fairy lights and tinsel, rumbling through the Cornish lanes on a dark December evening. In just a few short years, the Christmas tractor run has grown from a handful of local events into one of the countryside's best-loved new festive traditions, and it has well and truly arrived in Cornwall. North Cornwall now has a cracking one of its own, the North Cornwall Charity Christmas Tractor Run, back for 2026 in aid of Macmillan Cancer Support.
 
-So what exactly is a Christmas tractor run, and where can you see one near Bude? Here is our guide, from a working farm that thoroughly approves.
+So how did tractor runs become a Christmas tradition, when is the North Cornwall run, and where can you watch it near Bude? Here is everything you need, from a working farm just up the road that thoroughly approves.
 
 ## What is a Christmas tractor run?
 
@@ -32,17 +32,17 @@ A Christmas tractor run is just what it sounds like. Local farmers deck out thei
 
 The tradition has only recently taken hold here in the South West. The first North Cornwall Charity Christmas Tractor Run was held in 2025, after its organisers noticed how popular the events had become elsewhere in the country and decided our corner needed one of its own. The turnout caught everyone by surprise, with scores of beautifully decorated tractors rolling out alongside big crowds of supporters, and a new local tradition was born.
 
-This year's run returns on **Saturday 5 December 2026**, raising money for **Macmillan Cancer Support** and **Camelford &amp; District Cardiology**. Tractors meet at **Hallworthy Market from 5:30pm** and set off at **6pm**, before heading back to **the Wilsey Down Pub** for refreshments and a raffle. Everyone is welcome to come and cheer the convoy past, there is a prize for the best decorated tractor, vintage or vehicle, and if you fancy joining in, entry is £10 per tractor or £5 per passenger. You will find the organisers and all the latest details on the run's Facebook page.
+This year's run returns on **Saturday 5 December 2026**, raising money for [**Macmillan Cancer Support**](https://www.macmillan.org.uk/) and **Camelford &amp; District Cardiology**. Tractors meet at **Hallworthy Market from 5:30pm** and set off at **6pm**, before heading back to **the Wilsey Down Pub** for refreshments and a raffle. Everyone is welcome to come and cheer the convoy past, there is a prize for the best decorated tractor, vintage or vehicle, and if you fancy joining in, entry is £10 per tractor or £5 per passenger. You will find the organisers and all the latest details on the run's Facebook page.
 
-The convoy winds right through North Cornwall, so there are plenty of places to catch it along the way. From Hallworthy the route loops out through Otterham, Boscastle, Tintagel, Trebarwith, Delabole and Camelford before heading back. Routes and timings can change year to year, so check the organisers' Facebook page for the confirmed 2026 map before you pick your spot.
+The convoy winds right through North Cornwall, so there are plenty of places to catch it along the way. From Hallworthy the route loops out through Otterham, Boscastle, Tintagel, Trebarwith, Delabole and Camelford before heading back. Several of these villages, Boscastle and Tintagel among them, feature in our round-up of [top things to do around Bude](/top-holiday-ideas-bude/). Routes and timings can change year to year, so check the organisers' Facebook page for the confirmed 2026 map before you pick your spot.
 
 ## A midwinter morale boost for farmers
 
 For the farming community, these runs are about far more than lights and fundraising. Winter on a farm means dark mornings, dark evenings, and a great deal of time working alone in the wet and the cold. A tractor run gets everyone out together, sharing a laugh and a bit of festive spirit at exactly the point in the year when it is most needed. As a working farm ourselves, we think that is rather marvellous, and the fact that children are utterly transfixed by a giant, twinkling tractor trundling past is a lovely bonus.
 
-## Christmas 2026 tractor runs near Bude
+## A growing tradition: more tractor runs across Cornwall and Devon
 
-Here are some of the festive tractor runs happening near us this year. Dates, routes and start times can change, so always check the organisers' pages or local listings before you set off.
+The North Cornwall run is the closest to us, but it is part of a much bigger wave. New Christmas tractor runs are springing up all across Cornwall and Devon, and here are some of the others happening this year. Dates and routes can change, so always check the organisers' pages before you set off.
 
 **In Cornwall**
 
@@ -56,8 +56,6 @@ Here are some of the festive tractor runs happening near us this year. Dates, ro
 - **Tavistock Tractor Run** &ndash; Friday 11 December
 - **Hatherleigh Festive Tractor Run** &ndash; Sunday 20 December
 - **West Devon Vintage and Classics Club Christmas Tractor Run** &ndash; Sunday 20 December
-
-We will add the **Bude and Holsworthy** dates here as soon as they are confirmed, so do check back closer to the day.
 
 ## Make a festive evening of it
 
@@ -77,7 +75,7 @@ Saturday 5 December 2026. Tractors meet at Hallworthy Market from 5:30pm and set
 Yes, free from the roadside, though most runs collect donations for local charities, so do take some change.
 
 **Where can I see one near Bude?**
-The North Cornwall run on 5 December is the closest, with more across Cornwall and over the Devon border through December. We will add Bude and Holsworthy dates as soon as they are confirmed.
+The North Cornwall Charity Christmas Tractor Run on 5 December is the closest to Bude, around Hallworthy and the North Cornwall villages. There are more across Cornwall and over the Devon border through December too.
 
 ## Spend Christmas on a Cornish farm
 
