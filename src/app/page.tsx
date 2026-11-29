@@ -171,17 +171,25 @@ const NEARBY = [
 ];
 
 const BLOG_FEATURED = {
-  href: "/christmas-in-bude-2026/",
-  img: "/images/blog/pre-christmas-celebrations-bude/festive-light-trail.webp",
-  alt: "An illuminated festive light trail in the gardens near Bude, North Cornwall",
+  href: "/north-cornwall-christmas-tractor-run-2026/",
+  img: "/images/blog/north-cornwall-christmas-tractor-run-2026/tractor-run-lights.webp",
+  alt: "A tractor covered in colourful Christmas lights on the North Cornwall Charity Christmas Tractor Run",
   tag: "What's on",
-  title: "Christmas in Bude 2026: What's On",
+  title: "North Cornwall Christmas Tractor Run 2026",
   excerpt:
-    "From the Bude Christmas Fayre and carol nights to the Crooklets Christmas Day Swim and the RHS Rosemoor light trail, here's the festive line-up for 2026.",
-  date: "22 Nov 2026",
+    "A new Cornish tradition: the North Cornwall Charity Christmas Tractor Run lights up the lanes on 5 December. Here's where to watch it near Bude, and how to join in.",
+  date: "29 Nov 2026",
 };
 
 const BLOG_SECONDARY = [
+  {
+    href: "/christmas-in-bude-2026/",
+    img: "/images/blog/pre-christmas-celebrations-bude/festive-light-trail.webp",
+    alt: "An illuminated festive light trail in the gardens near Bude, North Cornwall",
+    tag: "What's on",
+    title: "Christmas in Bude 2026: What's On",
+    date: "22 Nov 2026",
+  },
   {
     href: "/pre-christmas-celebrations-bude/",
     img: "/images/blog/pre-christmas-celebrations-bude/winter-woodland-walk.webp",
@@ -189,14 +197,6 @@ const BLOG_SECONDARY = [
     tag: "Festive",
     title: "Pre-Christmas Celebrations in Bude for Family and Friends",
     date: "30 Oct 2026",
-  },
-  {
-    href: "/bude-blue-flag-beaches-2026/",
-    img: "/images/blog/bude-blue-flag-beaches-2026/summerleaze-aerial.jpg",
-    alt: "Aerial view of Summerleaze Beach and the sea pool at Bude, Cornwall",
-    tag: "Beaches",
-    title: "Bude's Blue Flag Beaches 2026: Summerleaze, Crooklets and Widemouth Bay",
-    date: "9 Nov 2026",
   },
 ];
 
