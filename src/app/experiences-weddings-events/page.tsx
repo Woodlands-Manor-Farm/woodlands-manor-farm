@@ -2,50 +2,56 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "@/components/marketing/marketing.module.css";
+import { Faq } from "@/components/seo/faq";
 import { SITE } from "@/lib/constants/seo";
 import { BOOK_HREF } from "@/lib/constants/nav";
 import { CAMP_BED_NOTE, TOTAL_GUEST_CAPACITY } from "@/lib/constants/properties";
 
-const EXPERIENCES = [
+type Experience = {
+  img: string;
+  alt: string;
+  type: string;
+  name: string;
+  body: string;
+  detail: string;
+  link?: { href: string; label: string };
+};
+
+const EXPERIENCES: Experience[] = [
   {
     img: "/images/farm/feeding-goats.jpg",
     alt: "Children feeding the pygmy goats at Woodlands",
     type: "Free with every stay",
     name: "Feed the Animals tour",
-    body: "Join Ruth on Wednesdays at 8am or Sundays at 8.30am to meet the alpacas, ponies, pigs, sheep, rabbits and chickens. Free for all Woodlands guests; please book in advance.",
+    body: "Join Ruth on Wednesdays at 8am or Sundays at 8.30am to meet the alpacas, ponies, pigs, sheep, rabbits and chickens. Free for all guests; please book in advance.",
     detail: "Wed 8am · Sun 8.30am · Advance booking",
-  },
-  {
-    img: "/images/home/c2909c0800e4042d.jpg",
-    alt: "Indoor heated swimming pool",
-    type: "Wellness",
-    name: "Pool sessions",
-    body: "Heated indoor pool kept at 30°C all year, so whatever the weather or season, it is ready to be enjoyed. Open 8am–8pm daily.",
-    detail: "8am–8pm daily · Free for guests",
+    link: { href: "/on-the-farm/", label: "Meet all the animals & watch the video" },
   },
   {
     img: "/images/farm/lulu-pony.jpg",
     alt: "Grooming Lulu the mini Shetland pony",
     type: "Outdoors",
     name: "Pony experience",
-    body: "Spend half an hour with Lulu, grooming, leading and brushing. £25 per half-hour session, for ages 3 and above. A maximum of two children can join each session, with no limit on accompanying adults. Available all year; please book in advance.",
+    body: "Half an hour grooming, leading and brushing Lulu. £25 per half-hour, for ages 3 and above, up to two children per session. Available all year; please book in advance.",
     detail: "£25 per half hour · Ages 3+ · Book in advance",
+    link: { href: "/on-the-farm/", label: "See the farm & its animals" },
+  },
+  {
+    img: "/images/home/c2909c0800e4042d.jpg",
+    alt: "Indoor heated swimming pool",
+    type: "Wellness",
+    name: "Pool sessions",
+    body: "Heated indoor pool kept at 30°C all year, ready whatever the weather or season. Open 8am–8pm daily, free for all guests.",
+    detail: "8am–8pm daily · Free for guests",
+    link: { href: "/about-woodlands-manor-farm-holiday-cottages-with-a-pool/", label: "About the pool" },
   },
   {
     img: "/images/bude/surf-lesson-bude.jpg",
     alt: "Children learning to surf on the waves at Bude, Cornwall",
     type: "Adventure",
-    name: "Surfing & Outdoor Adventure",
+    name: "Surfing & outdoor adventure",
     body: "We will arrange the right instructors to fit your needs, private or larger groups, families or more experienced surfers. We have the local knowledge to ensure you have a fabulous time.",
     detail: "All abilities · Advance booking required",
-  },
-  {
-    img: "/images/animals/d2e104531205804a.jpg",
-    alt: "Wedding setup at Woodlands",
-    type: "Exclusive use",
-    name: "Weddings & events",
-    body: `Hire the whole farm exclusively for your wedding, milestone birthday, corporate retreat or family reunion. Seven cottages and two yurts accommodate ${TOTAL_GUEST_CAPACITY} guests, with the pool and games room, plus a variety of locations to choose from, the courtyard, orchard and playing field. ${CAMP_BED_NOTE}`,
-    detail: `Sleeps ${TOTAL_GUEST_CAPACITY} · Camp beds by prior agreement`,
   },
   {
     img: "/images/blog-template/dcf926b3c1174be3.jpg",
@@ -58,9 +64,9 @@ const EXPERIENCES = [
 ];
 
 export const metadata: Metadata = {
-  title: "Experiences, Weddings & Events",
+  title: "Exclusive-Use Hire & Farm Experiences in Cornwall",
   description:
-    "Hire Woodlands Manor Farm exclusively for weddings, family celebrations, retreats, or join the Feed the Animals tour, pony experience or a surf lesson.",
+    "Hire the whole of Woodlands Manor Farm exclusively for a big family reunion, milestone birthday or celebration near Bude, Cornwall, seven cottages and two yurts with pool and games room, plus guest experiences like the Feed the Animals tour, pony sessions and surfing.",
   alternates: { canonical: "/experiences-weddings-events/" },
 };
 
@@ -69,8 +75,8 @@ export default function Page() {
     <>
       <section className={styles.hero}>
         <Image
-          src="/images/animals/d2e104531205804a.jpg"
-          alt="Experiences at Woodlands Manor Farm"
+          src="/images/home/farm-courtyard-cottages.jpg"
+          alt="The farm courtyard and cottages at Woodlands Manor Farm, available for exclusive-use hire"
           fill
           priority
           sizes="100vw"
@@ -79,15 +85,15 @@ export default function Page() {
         <div className={styles.heroOverlay} />
         <div className={styles.heroSplit}>
           <div className={styles.heroLeft}>
-            <p className={styles.heroEyebrow}>More than a place to stay</p>
+            <p className={styles.heroEyebrow}>The whole farm, or just the extras</p>
             <h1>
-              Experiences,
+              Exclusive-use hire
               <br />
-              <em>weddings &amp; events</em>
+              <em>&amp; farm experiences</em>
             </h1>
             <p>
-              Free farm tours, hands-on pony experiences, surfing and outdoor adventures, and
-              exclusive-use hire for the celebrations that matter most.
+              Book the entire farm for a big family gathering or celebration, or add a pony
+              session, surf lesson or the free Feed the Animals tour to your stay.
             </p>
           </div>
         </div>
@@ -100,9 +106,8 @@ export default function Page() {
         </h2>
         <p className={styles.sectionLead}>
           Some are free with every stay (the Feed the Animals tour, pool sessions). Others are
-          bookable add-ons (pony experiences, retreats). And some, weddings, exclusive-use, take
-          over the whole farm. Please book animal experiences and other experiences in advance,
-          including activities arranged through our partners.
+          bookable add-ons (pony experiences, surfing, retreats). Please book animal experiences
+          and other experiences in advance, including activities arranged through our partners.
         </p>
 
         <div className={styles.experienceGrid}>
@@ -116,6 +121,21 @@ export default function Page() {
                 <div className={styles.expName}>{e.name}</div>
                 <p className={styles.expBody}>{e.body}</p>
                 <div className={styles.expDetail}>{e.detail}</div>
+                {e.link ? (
+                  <Link
+                    href={e.link.href}
+                    style={{
+                      display: "inline-block",
+                      marginTop: 12,
+                      fontSize: 14,
+                      color: "var(--color-violet)",
+                      textDecoration: "underline",
+                      textUnderlineOffset: 2,
+                    }}
+                  >
+                    {e.link.label} →
+                  </Link>
+                ) : null}
               </div>
             </article>
           ))}
@@ -126,13 +146,15 @@ export default function Page() {
         <div style={{ maxWidth: 1280, margin: "0 auto" }}>
           <p className={`${styles.eyebrow} ${styles.eyebrowLight}`}>Exclusive use</p>
           <h2 className={`${styles.sectionTitle} ${styles.sectionTitleLight}`}>
-            Take the whole farm <em>for your event</em>
+            Take the whole farm, <em>just for your group</em>
           </h2>
           <p className={`${styles.sectionLead} ${styles.sectionLeadLight}`}>
-            Reunions, weddings, milestone birthdays, corporate retreats, school trips, hen
-            weekends, book the entire farm exclusively for up to {TOTAL_GUEST_CAPACITY} guests
-            across seven cottages and two yurts, with the pool, games room, fields and animals
-            all to yourselves. {CAMP_BED_NOTE}
+            Big family reunions, milestone birthdays and special celebrations, book the entire
+            farm exclusively for up to {TOTAL_GUEST_CAPACITY} guests across seven cottages and two
+            yurts, with the pool, games room, fields and animals all to yourselves. {CAMP_BED_NOTE}{" "}
+            Whole-farm dates are limited and book up well ahead, especially in summer and the
+            school holidays, so do get in touch early with your dates. We have also hosted a
+            wedding here and can occasionally accommodate one when the calendar allows, just ask.
           </p>
           <Link
             href={`mailto:${SITE.contact.email}?subject=Exclusive use enquiry`}
@@ -144,11 +166,39 @@ export default function Page() {
         </div>
       </section>
 
+      <Faq
+        eyebrow="Good to know"
+        heading="Exclusive-use hire: your questions answered"
+        items={[
+          {
+            q: "Can we hire the whole of Woodlands Manor Farm?",
+            a: `Yes. For exclusive use you take all seven cottages and both yurts, sleeping up to ${TOTAL_GUEST_CAPACITY} guests, with the heated indoor pool, games room, playing field, woodland and the farm animals all to your group. Whole-farm dates are limited, so book as far ahead as you can.`,
+          },
+          {
+            q: "What size group suits exclusive use?",
+            a: `Anything from a large family holiday to a reunion, milestone birthday or special celebration. We sleep up to ${TOTAL_GUEST_CAPACITY} across the cottages and yurts. ${CAMP_BED_NOTE}`,
+          },
+          {
+            q: "How far ahead should we book exclusive use?",
+            a: "As early as possible. We are a busy working farm and often booked up well in advance, particularly for summer and the school holidays, and whole-farm availability is limited, so early dates give you the best chance.",
+          },
+          {
+            q: "Do you host weddings?",
+            a: "We have hosted one wedding and can occasionally accommodate one when whole-farm dates line up. It is rare, because a wedding needs both a specific date and the whole farm free, but if you are flexible on dates do get in touch and we will see what is possible.",
+          },
+          {
+            q: "What is included in an exclusive-use booking?",
+            a: "Every cottage and yurt, the heated indoor pool kept at 30°C all year, the games room, playing field, woodland walks and the farm animals, including Ruth's free Feed the Animals tour.",
+            link: { href: "/on-the-farm/", label: "See life on the farm" },
+          },
+        ]}
+      />
+
       <section className={styles.finalCta}>
         <h2>
           Plan something <em>memorable</em>
         </h2>
-        <p>Book a stay or call to discuss exclusive-use, weddings, or a custom experience.</p>
+        <p>Book a stay, or call to discuss exclusive-use hire or a custom experience.</p>
         <div className={styles.finalCtaButtons}>
           <Link href={BOOK_HREF} className={styles.btnWhite}>
             Check availability
