@@ -78,7 +78,7 @@ export function HeroCarousel() {
 
       <div className={styles.heroContent}>
         <p className={styles.heroEyebrow}>
-          A 17th-century farm · Coombe Valley · Bude · Cornwall
+          A 17th-century farm stay · Coombe Valley · Bude · Cornwall
         </p>
         <h1 className={styles.heroHeadline}>
           Slow down.
