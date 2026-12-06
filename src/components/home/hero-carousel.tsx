@@ -83,7 +83,7 @@ export function HeroCarousel() {
         <h1 className={styles.heroHeadline}>
           Slow down.
           <br />
-          Breathe in <em>Cornwall.</em>
+          Wake up on a <em>Cornish farm.</em>
         </h1>
         <p className={styles.heroBody}>
           Seven characterful cottages, two Mongolian yurts, an indoor heated pool, and friendly farm
