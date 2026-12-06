@@ -21,9 +21,17 @@ type Props = {
   /** SuperControl property ID, required for per-property embed. Omit for the master calendar. */
   propertyId?: string;
   className?: string;
+  /**
+   * Load the embed script eagerly (afterInteractive) rather than on idle.
+   * Use on pages where the calendar is the primary content (book-direct,
+   * property pages). On pages where the widget sits below the fold (e.g. the
+   * homepage) leave this false so the script loads during idle time and does
+   * not compete with the initial render.
+   */
+  eager?: boolean;
 };
 
-export function SuperControlWidget({ propertyId, className }: Props) {
+export function SuperControlWidget({ propertyId, className, eager = false }: Props) {
   const isMaster = !propertyId;
 
   // On client-side navigation between widget pages the <Script> is already
@@ -56,7 +64,7 @@ export function SuperControlWidget({ propertyId, className }: Props) {
       </div>
       <Script
         src={SCRIPT_SRC}
-        strategy="afterInteractive"
+        strategy={eager ? "afterInteractive" : "lazyOnload"}
         id="supercontrol-embed"
         onLoad={() => {
           // embed.js attaches a window.load listener that defines

@@ -111,7 +111,7 @@ export default function Page() {
               border: "1px solid rgba(127,151,137,0.18)",
             }}
           >
-            <SuperControlWidget />
+            <SuperControlWidget eager />
           </div>
         </div>
       </section>
