@@ -130,7 +130,7 @@ Visit Bude has a full listing page of all events month by month – [click here 
 -   [Circus Funtasia](https://www.visitbude.info/event/circus-funtasia/2024-10-28/)
 -   [The Best of Grohl](https://www.visitbude.info/event/the-best-of-grohl-the-carriers-inn-bude/)
 -   [Breaking Out Art Exhibition](https://www.visitbude.info/event/breaking-out-art-exhibition/2024-10-26/)
--   And [Bude’s Annual Open Studio](https://www.visitbude.info/event/open-studio/)
+-   And Bude’s Annual Open Studio
 
 Of course, the ever-popular garden and theme parks and animal attractions are also open and a full list of these famous Cornish activities [can be found here](/news/) – from [The Eden Project](https://www.edenproject.com/), [RHS Rosemoor,](https://www.rhs.org.uk/gardens/rosemoor?utm_source=google&utm_medium=cpc&utm_campaign=20406277102&utm_adgroup=&utm_term=&utm_content=&gad_source=1&gclid=CjwKCAjwnei0BhB-EiwAA2xuBkZA-UbgEJDQcVup9UnlJorvOt0xQw05gtyAiS1Wy9Bk2lEGSx1dKRoCpCgQAvD_BwE&gclsrc=aw.ds) [Tintagel Castle](https://www.english-heritage.org.uk/visit/places/tintagel-castle/), [The Lost Gardens of Heligan](https://www.heligan.com/) to [The Milky Way](https://www.themilkyway.co.uk/), [The Big Sheep](https://www.thebigsheep.co.uk/) to [Exmoor Zoo](https://www.exmoorzoo.co.uk/?utm_campaign=General&utm_source=google&utm_medium=ppc&utm_term=zoo%20exmoor&utm_content=4269422-e1-ng-me-c20207638539-g150398515395-a660165970308-uCjwKCAjwnei0BhB-EiwAA2xuBnSJ7rMC3fui9b8yBVVztP-9fpH9A13YygGfgWqHgyIReiKE4rlG2hoCAxsQAvD_BwE-cat11362450-kzoo%20exmoor-modexmoor&gad_source=1&gclid=CjwKCAjwnei0BhB-EiwAA2xuBnSJ7rMC3fui9b8yBVVztP-9fpH9A13YygGfgWqHgyIReiKE4rlG2hoCAxsQAvD_BwE), you wont be disappointed.
 
