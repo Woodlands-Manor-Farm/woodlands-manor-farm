@@ -182,7 +182,7 @@ export function PropertyPage({ data }: { data: PropertyPageData }) {
               best price guaranteed.
             </p>
             <div className={styles.widgetWrap}>
-              <SuperControlWidget propertyId={property.superControlId} />
+              <SuperControlWidget propertyId={property.superControlId} eager />
             </div>
             {sisterYurt ? (
               <p className={styles.sisterCta}>
