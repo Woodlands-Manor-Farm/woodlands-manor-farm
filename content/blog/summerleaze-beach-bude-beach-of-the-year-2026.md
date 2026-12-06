@@ -20,7 +20,7 @@ faqs:
     a: "Summerleaze is around six miles from the farm, a short drive away. Our very nearest beaches, Duckpool and Sandymouth, are just two miles away."
 ---
 
-Every so often the rest of the country catches up with what we locals have always known. This year it was official: **Summerleaze Beach in Bude has been named Beach of the Year 2026** in The Times and The Sunday Times' annual round-up of the best beaches in the UK. Not Falmouth, not St Ives, not one of the big-name surf spots further down the coast, but our own stretch of golden sand just up the road. We couldn't be prouder.
+Every so often the rest of the country catches up with what we locals have always known. This year it was official: **Summerleaze Beach in Bude has been named Beach of the Year 2026** in [The Times and The Sunday Times](https://www.thetimes.com/travel/destinations/uk-travel/england/cornwall/this-cornish-spot-is-2026-beach-of-the-year-heres-why-lgn5906fj)' annual round-up of the best beaches in the UK. Not Falmouth, not St Ives, not one of the big-name surf spots further down the coast, but our own stretch of golden sand just up the road. We couldn't be prouder.
 
 If you're already dreaming about your 2027 holiday, here is why Summerleaze earned the top spot, and why a farm two miles from the North Cornwall coast might be the perfect place to stay while you enjoy it.
 
