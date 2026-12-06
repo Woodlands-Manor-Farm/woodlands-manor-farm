@@ -30,6 +30,14 @@ The paper's travel team inspect hundreds of beaches up and down the country each
 
 And it is easy to see why. At low tide the beach opens out into a vast expanse of soft, pale sand, framed by low cliffs and the River Neet running down to meet the sea. There is a proper, friendly, family-holiday feel to it: lifeguards through the season, the famous candy-striped beach huts for hire, toilets and showers, a café or two within strolling distance, and even an EV charge point for the electric cars. It manages to be both a classic British seaside beach and something quietly special.
 
+## See Summerleaze from the air
+
+Words only go so far. This beautiful drone flyover captures Summerleaze, the Sea Pool and the whole sweep of the coastline far better than we ever could:
+
+[![Aerial drone view of Summerleaze Beach and the Bude Sea Pool, Cornwall](https://img.youtube.com/vi/4J9S8lRTO_M/maxresdefault.jpg)](https://www.youtube.com/watch?v=4J9S8lRTO_M)
+
+*Drone footage by [Views of Cornwall](https://www.youtube.com/@ViewsofCornwall), used with our thanks and their kind permission. [Watch the full flyover on YouTube](https://www.youtube.com/watch?v=4J9S8lRTO_M), and do explore [more of their Cornwall films](https://www.youtube.com/@ViewsofCornwall).*
+
 ## The jewel in the crown: Bude Sea Pool
 
 No piece about Summerleaze would be complete without the [**Bude Sea Pool**](https://www.budeseapool.org/). Tucked into the rocks at the edge of the beach, this semi-natural tidal pool is refilled by the sea at every high tide, and lovingly looked after by a team of local volunteers. It is free to use, safe for little ones to paddle and splash, and a bucket-list sea swim for the grown-ups, whatever the time of year. On a sunny day there is nowhere happier in Cornwall.
