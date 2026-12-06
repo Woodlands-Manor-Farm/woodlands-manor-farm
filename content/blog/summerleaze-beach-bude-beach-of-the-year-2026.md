@@ -34,6 +34,8 @@ And it is easy to see why. At low tide the beach opens out into a vast expanse o
 
 No piece about Summerleaze would be complete without the [**Bude Sea Pool**](https://www.budeseapool.org/). Tucked into the rocks at the edge of the beach, this semi-natural tidal pool is refilled by the sea at every high tide, and lovingly looked after by a team of local volunteers. It is free to use, safe for little ones to paddle and splash, and a bucket-list sea swim for the grown-ups, whatever the time of year. On a sunny day there is nowhere happier in Cornwall.
 
+![Swimmers enjoying the tidal Bude Sea Pool at Summerleaze Beach, Bude](/images/bude/bude-sea-pool-swimmers.jpg)
+
 ## Our top picks for beach watching, rain or shine
 
 One of the joys of Summerleaze is that you can soak it all up without a grain of sand between your toes, and on a wild, stormy day there is nothing better than watching the waves crash in from somewhere warm and dry, a proper Cornish treat in hand. These are our favourite spots for beach watching with some lovely Cornish food and drink, whatever the weather:
