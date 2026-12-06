@@ -9,6 +9,7 @@ import {
   infoStyles as styles,
 } from "@/components/info/info-shell";
 import { FarmVideo } from "@/components/ui/farm-video";
+import { Faq } from "@/components/seo/faq";
 
 const ANIMALS = [
   {
@@ -228,6 +229,34 @@ export default function Page() {
           subtitle="Watch the preview"
         />
       </section>
+
+      <Faq
+        eyebrow="Good to know"
+        heading="A Cornish farm stay: your questions answered"
+        items={[
+          {
+            q: "What is included in a farm stay at Woodlands?",
+            a: "Every stay includes free use of our heated indoor pool (a warm 30°C, open all year), the games room, and Ruth's twice-weekly Feed the Animals session. You will also have fifteen acres of bluebell woodland, a playing field and the peaceful Coombe Valley on your doorstep.",
+          },
+          {
+            q: "Is a Cornish farm stay good for families?",
+            a: "Very much so. Children love meeting the ponies, alpacas, pigs, goats, sheep and rabbits, feeding them with Ruth, and the pony experiences. With cottages sleeping 2 to 12, it suits everyone from couples to big family gatherings.",
+          },
+          {
+            q: "Can children feed the animals?",
+            a: "Yes. The free Feed the Animals session runs twice a week, Sundays at 8.30am and Wednesdays at 8am, and children are very welcome to join in (please book in advance). There are also paid pony and alpaca experiences you can arrange with Ruth and Andy.",
+          },
+          {
+            q: "Where is the farm?",
+            a: "Woodlands Manor Farm is in the Coombe Valley near Bude, North Cornwall, two miles from the coast and some of Cornwall's best beaches.",
+          },
+          {
+            q: "How do I book a farm stay in Cornwall?",
+            a: "Book direct with us for the best rate with no booking fees. You can check availability online or call Andy to arrange your stay.",
+            link: { href: "/holiday-cottage-direct-booking-woodlands-cornwall/", label: "Book your farm stay direct" },
+          },
+        ]}
+      />
 
       <CtaStrip
         title="See the farm for yourself"

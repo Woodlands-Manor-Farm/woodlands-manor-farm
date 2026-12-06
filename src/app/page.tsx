@@ -213,8 +213,8 @@ export default function HomePage() {
             Holiday cottages &amp; glamping yurts in Bude, <em>North Cornwall</em>
           </h2>
           <p className={styles.introBody}>
-            Woodlands Manor Farm is a 17th-century farm in the peaceful Coombe Valley,
-            two miles from Bude&rsquo;s beaches. Our seven{" "}
+            Woodlands Manor Farm is a 17th-century farm stay in the peaceful Coombe Valley
+            of North Cornwall, two miles from Bude&rsquo;s beaches. Our seven{" "}
             <Link href="/bude-holiday-cottages/">holiday cottages</Link> and two luxury{" "}
             <Link href="/yurts/">glamping yurts</Link> sleep 2 to 12, every stay includes our{" "}
             <Link href="/about-woodlands-manor-farm-holiday-cottages-with-a-pool/">
