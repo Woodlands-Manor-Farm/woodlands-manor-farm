@@ -137,8 +137,8 @@ export default function Page() {
             },
             {
               icon: "🌿",
-              title: "Bluebell woodland",
-              body: "An ancient woodland walk on the farm, carpeted in bluebells April and May. Beautiful in any season, and your dog will love it.",
+              title: "Ancient bluebell woodland",
+              body: "A genuine ancient woodland, recognised by the Woodland Trust: oak, beech and ash above a spring carpet of bluebells, with old rides, a hazel coppice and a stream winding through the valley. Beautiful in any season, and your dog will love it.",
               variant: "dark",
             },
             {
@@ -236,7 +236,7 @@ export default function Page() {
         items={[
           {
             q: "What is included in a farm stay at Woodlands?",
-            a: "Every stay includes free use of our heated indoor pool (a warm 30°C, open all year), the games room, and Ruth's twice-weekly Feed the Animals session. You will also have fifteen acres of bluebell woodland, a playing field and the peaceful Coombe Valley on your doorstep.",
+            a: "Every stay includes free use of our heated indoor pool (a warm 30°C, open all year), the games room, and Ruth's twice-weekly Feed the Animals session. You will also have fifteen acres of Woodland Trust-recognised ancient bluebell woodland, a playing field and the peaceful Coombe Valley on your doorstep.",
           },
           {
             q: "Is a Cornish farm stay good for families?",
