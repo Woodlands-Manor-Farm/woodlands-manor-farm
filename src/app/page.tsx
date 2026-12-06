@@ -16,7 +16,7 @@ const INTRO_TILES = [
     title: "Heated Indoor Pool",
     body: "Swim whatever the weather, kept at a warm 30°C all year, a firm family favourite",
     objectPosition: "center",
-    href: "/on-the-farm/",
+    href: "/about-woodlands-manor-farm-holiday-cottages-with-a-pool/",
   },
   {
     src: "/images/home/b2879a790a48a11e.jpg",
@@ -40,7 +40,7 @@ const INTRO_TILES = [
     title: "5-Star Interiors",
     body: "TripAdvisor Travellers' Choice & Booking.com awards, beautifully appointed throughout",
     objectPosition: "center",
-    href: "/reviews/",
+    href: "/bude-holiday-cottages/",
   },
 ];
 
@@ -166,7 +166,7 @@ const NEARBY = [
   { name: "Duckpool Beach (National Trust)", distance: "2 miles" },
   { name: "Sandymouth Beach (National Trust)", distance: "2.5 miles" },
   { name: "Bude town & sea pool", distance: "6 miles" },
-  { name: "Bude Surf School", distance: "7 miles" },
+  { name: "Bude Surf School", distance: "6 miles" },
   { name: "The Bush Inn, Morwenstow", distance: "4 miles" },
 ];
 
