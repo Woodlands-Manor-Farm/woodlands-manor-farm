@@ -46,6 +46,15 @@ const EXPERIENCES: Experience[] = [
     link: { href: "/about-woodlands-manor-farm-holiday-cottages-with-a-pool/", label: "About the pool" },
   },
   {
+    img: "/images/farm/bluebell-woodland.jpg",
+    alt: "Bluebells carpeting the ancient woodland at Woodlands Manor Farm",
+    type: "Free with every stay",
+    name: "Wander our ancient woodland",
+    body: "A broadleaved ancient woodland, officially recognised by the Woodland Trust, tumbles down the valley on the farm. Follow the old rides beneath oak, beech and ash, past disused quarries and a historic hazel coppice, down to a fern-fringed stream, and in April and May a carpet of bluebells.",
+    detail: "Free to explore · Bluebells April to May",
+    link: { href: "/on-the-farm/", label: "More about life on the farm" },
+  },
+  {
     img: "/images/bude/surf-lesson-bude.jpg",
     alt: "Children learning to surf on the waves at Bude, Cornwall",
     type: "Adventure",
