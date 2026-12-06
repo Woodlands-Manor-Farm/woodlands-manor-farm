@@ -81,9 +81,9 @@ const ANIMALS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Farm Holidays in Cornwall, Stay on a Real Cornish Farm",
+  title: "Farm Stay in Cornwall, Holidays on a Real Cornish Farm",
   description:
-    "Farm holidays in Bude, North Cornwall, stay on a real Cornish farm with free animal feeding twice a week, pony experiences, alpacas, pigs, goats and chickens, plus a heated indoor pool and cottages sleeping 2 to 12.",
+    "A farm stay in Bude, North Cornwall, holidays on a real working Cornish farm with free animal feeding twice a week, pony experiences, alpacas, pigs, goats and chickens, plus a heated indoor pool and cottages sleeping 2 to 12.",
   alternates: { canonical: "/on-the-farm/" },
 };
 
@@ -93,23 +93,23 @@ export default function Page() {
       <InfoHero
         image="/images/farm/meadow-woodlands-sign.jpg"
         alt="The Woodlands sign in the meadow at Woodlands Manor Farm"
-        eyebrow="Woodlands Manor Farm · On the Farm"
+        eyebrow="Woodlands Manor Farm · A Cornish farm stay"
         title={
           <>
             Life on <em>the farm</em>
           </>
         }
-        description="A proper farm holiday in Cornwall, free animal feeding, pony experiences, heated indoor pool, games room, woodland walks and a peaceful valley two miles from Bude's beaches."
+        description="A proper farm stay in Cornwall, free animal feeding, pony experiences, heated indoor pool, games room, woodland walks and a peaceful valley two miles from Bude's beaches."
       />
       <AboutSubnav activeHref="/on-the-farm/" />
 
       <div className={styles.pageContent}>
         <p className={styles.eyebrow}>Everything on site</p>
         <h2 className={styles.sectionTitle}>
-          A farm built for <em>holidays</em>
+          A Cornish <em>farm stay</em>, built for holidays
         </h2>
         <p className={styles.sectionBody}>
-          Woodlands has slowly grown, over twenty years, into a proper holiday farm. Every
+          Woodlands has slowly grown, over twenty years, into a proper farm stay. Every
           facility you see has been added because guests asked for it, or because Andy and Ruth
           wanted you to have it. The pool, games room and animal feeding are included in your stay;
           paid experiences and EV charging are available too.
