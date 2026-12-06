@@ -40,7 +40,7 @@ const INTRO_TILES = [
     title: "5-Star Interiors",
     body: "TripAdvisor Travellers' Choice & Booking.com awards, beautifully appointed throughout",
     objectPosition: "center",
-    href: "/reviews/",
+    href: "/bude-holiday-cottages/",
   },
 ];
 
