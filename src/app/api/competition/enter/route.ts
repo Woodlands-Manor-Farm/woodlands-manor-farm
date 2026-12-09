@@ -30,6 +30,7 @@ export async function POST(request: Request) {
   const phoneRaw = textField(data, "phone", 40);
   const consent = data.consent === true;
   const guesses = (data.guesses && typeof data.guesses === "object" ? data.guesses : {}) as GuessMap;
+  const timeSeconds = Number.isFinite(data.timeSeconds) ? Math.max(0, Math.round(Number(data.timeSeconds))) : null;
 
   if (!fullName || !email || !EMAIL_PATTERN.test(email)) {
     return formResponse({ error: "Please enter your name and a valid email address." }, 400);
@@ -55,11 +56,15 @@ export async function POST(request: Request) {
   if (LIST_ENTRANTS) listIds.push(LIST_ENTRANTS);
   if (fullHouse && LIST_ALL_CORRECT) listIds.push(LIST_ALL_CORRECT);
 
-  const attributes: Record<string, string> = { FIRSTNAME: firstName, LASTNAME: lastName };
-  if (phone) attributes.SMS = phone;
+  // Full attribute set. SMS (phone) and COMP_TIME are optional extras — if the
+  // Brevo account doesn't have them, we retry with just the standard name fields
+  // so an entry is never lost over an unknown attribute.
+  const baseAttrs: Record<string, string> = { FIRSTNAME: firstName, LASTNAME: lastName };
+  const fullAttrs: Record<string, string> = { ...baseAttrs };
+  if (phone) fullAttrs.SMS = phone;
+  if (timeSeconds != null) fullAttrs.COMP_TIME = String(timeSeconds);
 
-  async function createContact(withPhone: boolean) {
-    const attrs = withPhone ? attributes : { FIRSTNAME: firstName, LASTNAME: lastName };
+  function createContact(attrs: Record<string, string>) {
     return fetch("https://api.brevo.com/v3/contacts", {
       method: "POST",
       headers: { "api-key": env.BREVO_API_KEY!, "Content-Type": "application/json" },
@@ -74,9 +79,10 @@ export async function POST(request: Request) {
   }
 
   try {
-    let res = await createContact(Boolean(phone));
-    // If Brevo rejects the phone format, retry once without it (phone is optional).
-    if (!res.ok && phone) res = await createContact(false);
+    let res = await createContact(fullAttrs);
+    // If Brevo rejects an optional attribute (phone format / unknown field), retry
+    // with just the standard name fields so the entry still lands on the list.
+    if (!res.ok && (phone || timeSeconds != null)) res = await createContact(baseAttrs);
     const saved = res.ok;
     if (!saved) console.error("Brevo competition entry failed", res.status);
     return formResponse({ ok: true, correct, total, fullHouse, saved });

@@ -1,11 +1,19 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import { COTTAGES, TREES, TOTAL_TREES } from "@/lib/competition";
 import styles from "./competition.module.css";
 
 type Results = Record<string, boolean>;
+
+const SHARE_URL = "https://woodlandsmanorfarm.co.uk/win-a-cornish-escape/";
+
+function fmt(total: number): string {
+  const m = Math.floor(total / 60);
+  const s = total % 60;
+  return `${m}:${String(s).padStart(2, "0")}`;
+}
 
 export function TreeMatchGame() {
   const [open, setOpen] = useState<Record<number, boolean>>({});
@@ -13,6 +21,11 @@ export function TreeMatchGame() {
   const [results, setResults] = useState<Results | null>(null);
   const [checking, setChecking] = useState(false);
   const [checkError, setCheckError] = useState<string | null>(null);
+
+  // Timer (personal, just for fun — never decides the winner)
+  const [startedAt, setStartedAt] = useState<number | null>(null);
+  const [now, setNow] = useState<number>(Date.now());
+  const [completedSeconds, setCompletedSeconds] = useState<number | null>(null);
 
   // Entry form
   const [fullName, setFullName] = useState("");
@@ -22,18 +35,31 @@ export function TreeMatchGame() {
   const [entering, setEntering] = useState(false);
   const [entered, setEntered] = useState<null | { fullHouse: boolean; correct: number; total: number }>(null);
   const [enterError, setEnterError] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
 
-  const answeredCount = useMemo(
-    () => TREES.filter((t) => guesses[t.door]).length,
-    [guesses],
-  );
+  const answeredCount = useMemo(() => TREES.filter((t) => guesses[t.door]).length, [guesses]);
   const allAnswered = answeredCount === TOTAL_TREES;
   const correctCount = results ? Object.values(results).filter(Boolean).length : 0;
   const fullHouse = results != null && correctCount === TOTAL_TREES;
 
+  // Tick the clock once a second while playing.
+  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  useEffect(() => {
+    if (startedAt && completedSeconds == null) {
+      intervalRef.current = setInterval(() => setNow(Date.now()), 1000);
+      return () => { if (intervalRef.current) clearInterval(intervalRef.current); };
+    }
+  }, [startedAt, completedSeconds]);
+
+  const elapsed = completedSeconds ?? (startedAt ? Math.max(0, Math.floor((now - startedAt) / 1000)) : 0);
+
+  function openDoor(door: number) {
+    setStartedAt((s) => s ?? Date.now()); // start the clock on the first door
+    setOpen((o) => ({ ...o, [door]: true }));
+  }
+
   function pick(door: number, cottage: string) {
     setGuesses((g) => ({ ...g, [door]: cottage }));
-    // Clear the tick/cross for this door when they change their mind.
     setResults((r) => {
       if (!r) return r;
       const next = { ...r };
@@ -54,6 +80,9 @@ export function TreeMatchGame() {
       if (!res.ok) throw new Error("check failed");
       const data = await res.json();
       setResults(data.results as Results);
+      if (data.fullHouse && completedSeconds == null && startedAt) {
+        setCompletedSeconds(Math.max(0, Math.floor((Date.now() - startedAt) / 1000)));
+      }
     } catch {
       setCheckError("Sorry, something went wrong checking your answers. Please try again.");
     } finally {
@@ -69,7 +98,7 @@ export function TreeMatchGame() {
       const res = await fetch("/api/competition/enter", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ fullName, email, phone, consent, guesses }),
+        body: JSON.stringify({ fullName, email, phone, consent, guesses, timeSeconds: completedSeconds ?? elapsed }),
       });
       const data = await res.json();
       if (!res.ok) {
@@ -84,13 +113,45 @@ export function TreeMatchGame() {
     }
   }
 
+  const shareText =
+    completedSeconds != null
+      ? `I matched all 7 Christmas trees to their cottages at Woodlands Manor Farm in ${fmt(completedSeconds)} — and I'm in to win a Cornish yurt break! Can you beat my time?`
+      : `Play Woodlands Manor Farm's Christmas tree game for the chance to win a Cornish yurt break!`;
+  const waHref = `https://wa.me/?text=${encodeURIComponent(shareText + " " + SHARE_URL)}`;
+  const fbHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SHARE_URL)}`;
+
+  async function copyLink() {
+    try {
+      await navigator.clipboard.writeText(SHARE_URL);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      /* ignore */
+    }
+  }
+
+  const ShareRow = (
+    <div className={styles.share}>
+      <a className={`${styles.shareBtn} ${styles.shareWa}`} href={waHref} target="_blank" rel="noreferrer">
+        Share on WhatsApp
+      </a>
+      <a className={`${styles.shareBtn} ${styles.shareFb}`} href={fbHref} target="_blank" rel="noreferrer">
+        Share on Facebook
+      </a>
+      <button type="button" className={`${styles.shareBtn} ${styles.shareCopy}`} onClick={copyLink}>
+        {copied ? "Link copied!" : "Copy link"}
+      </button>
+    </div>
+  );
+
   return (
     <div>
-      {/* Progress */}
+      {/* Progress + timer */}
       <div className={styles.progress}>
         <span>
           <strong>{answeredCount}</strong> / {TOTAL_TREES} doors matched
         </span>
+        <span className={styles.timer}>⏱ {fmt(elapsed)}</span>
         {results && (
           <span className={fullHouse ? styles.progressWin : undefined}>
             {fullHouse ? "🎉 All correct!" : `${correctCount} / ${TOTAL_TREES} correct so far`}
@@ -111,7 +172,7 @@ export function TreeMatchGame() {
                 <button
                   type="button"
                   className={styles.doorFront}
-                  onClick={() => setOpen((o) => ({ ...o, [tree.door]: true }))}
+                  onClick={() => openDoor(tree.door)}
                   aria-label={`Open door ${tree.door}`}
                 >
                   <span className={styles.doorNumber}>{tree.door}</span>
@@ -167,6 +228,12 @@ export function TreeMatchGame() {
           <p className={styles.hint}>Open all seven doors and choose a cottage for each to check your answers.</p>
         )}
         {checkError && <p className={styles.error}>{checkError}</p>}
+        {fullHouse && !entered && (
+          <p className={styles.win}>
+            🎄 You matched all seven in <strong>{fmt(completedSeconds ?? elapsed)}</strong>! Enter below, then
+            challenge a friend to beat your time.
+          </p>
+        )}
         {results && !fullHouse && (
           <p className={styles.hint}>
             Not quite! Only entries with all seven correct go into the prize draw — tweak your answers and try
@@ -188,33 +255,16 @@ export function TreeMatchGame() {
           <div className={styles.fieldRow}>
             <label className={styles.field}>
               Full name
-              <input
-                type="text"
-                value={fullName}
-                onChange={(e) => setFullName(e.target.value)}
-                required
-                autoComplete="name"
-              />
+              <input type="text" value={fullName} onChange={(e) => setFullName(e.target.value)} required autoComplete="name" />
             </label>
             <label className={styles.field}>
               Email
-              <input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                required
-                autoComplete="email"
-              />
+              <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required autoComplete="email" />
             </label>
           </div>
           <label className={styles.field}>
             Phone <span className={styles.optional}>(optional — so we can reach you quickly if you win)</span>
-            <input
-              type="tel"
-              value={phone}
-              onChange={(e) => setPhone(e.target.value)}
-              autoComplete="tel"
-            />
+            <input type="tel" value={phone} onChange={(e) => setPhone(e.target.value)} autoComplete="tel" />
           </label>
           <label className={styles.consent}>
             <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} required />
@@ -237,8 +287,8 @@ export function TreeMatchGame() {
           <h3>Thank you, you&rsquo;re entered! 🎄</h3>
           {entered.fullHouse ? (
             <p>
-              You matched all seven trees correctly — you&rsquo;re in the draw for {" "}
-              <strong>three nights in a yurt for four</strong>. Good luck! We&rsquo;ll be in touch if you win.
+              You matched all seven trees correctly{completedSeconds != null ? ` in ${fmt(completedSeconds)}` : ""} —
+              you&rsquo;re in the draw for <strong>three nights in a yurt for four</strong>. Good luck!
             </p>
           ) : (
             <p>
@@ -246,7 +296,8 @@ export function TreeMatchGame() {
               all-correct entries go into the prize draw, so do come back and tweak your answers before it closes.
             </p>
           )}
-          <p className={styles.thanksShare}>Know someone who&rsquo;d love this? Share it and spread the festive cheer!</p>
+          <p className={styles.thanksShare}>Know someone who&rsquo;d love this? Challenge them to beat you!</p>
+          {ShareRow}
         </div>
       )}
     </div>
