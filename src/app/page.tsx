@@ -203,25 +203,6 @@ const BLOG_SECONDARY = [
 export default function HomePage() {
   return (
     <>
-      {/* Competition banner */}
-      <Link
-        href="/win-a-cornish-escape/"
-        style={{
-          display: "block",
-          background: "linear-gradient(90deg, #2f4638, #24362b)",
-          color: "#f7f4ef",
-          textAlign: "center",
-          padding: "13px 20px",
-          textDecoration: "none",
-          fontSize: 15,
-          lineHeight: 1.5,
-        }}
-      >
-        🎄 <strong style={{ color: "#e9c46a" }}>WIN a Cornish escape</strong> — match our cottage Christmas trees for
-        the chance to win 3 nights for 4 in a yurt.{" "}
-        <span style={{ textDecoration: "underline", whiteSpace: "nowrap" }}>Play now →</span>
-      </Link>
-
       <HeroCarousel />
 
       {/* Intro */}
