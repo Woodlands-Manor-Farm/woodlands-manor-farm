@@ -24,8 +24,8 @@ export default function Page() {
           </h1>
           <p className={styles.heroBody}>
             Every one of our seven cottages is dressed for Christmas — and every tree is a little different. Match
-            each tree to the right cottage, get all seven correct, and you&rsquo;ll be entered to win{" "}
-            <strong>{COMPETITION.prize}</strong>.
+            each tree to a cottage, enter your details, and you&rsquo;re in the draw to win{" "}
+            <strong>{COMPETITION.prize}</strong>. No need to get them all right — every entry has an equal chance.
           </p>
           <p className={styles.heroMeta}>
             Free to enter · Closes {COMPETITION.closesLabel} · Winner announced {COMPETITION.winnerLabel}
@@ -49,15 +49,15 @@ export default function Page() {
           <li>
             <span className={styles.stepNum}>2</span>
             <div>
-              <strong>Match each tree to its cottage.</strong> Check your answers as many times as you like — keep
-              going until you&rsquo;ve got all seven.
+              <strong>Match each tree to a cottage.</strong> Go with your best guess — no peeking! We&rsquo;ll reveal
+              the answers when we announce the winner.
             </div>
           </li>
           <li>
             <span className={styles.stepNum}>3</span>
             <div>
-              <strong>Enter your details.</strong> Everyone with all seven correct goes into the draw for a free
-              yurt break.
+              <strong>Enter your details.</strong> Everyone who enters goes into the prize draw for a free yurt
+              break — the winner is picked at random.
             </div>
           </li>
         </ol>
@@ -89,12 +89,13 @@ export default function Page() {
           <li>The promoter is Woodlands Manor Farm Holidays Ltd, Woodford, Bude, Cornwall, EX23 9HT.</li>
           <li>Entry is free and open to residents of the United Kingdom aged 18 or over. One entry per person.</li>
           <li>
-            To enter, correctly match all seven Christmas trees to the correct cottages and submit your name, email
-            and (optional) contact number via this page.
+            To enter, match each of the seven Christmas trees to a cottage and submit your name, email and
+            (optional) contact number via this page. No purchase necessary.
           </li>
           <li>
             The competition closes at 11:59pm on {COMPETITION.closesLabel}. The winner will be drawn at random from
-            all entries with all seven correct answers and notified by {COMPETITION.winnerLabel}.
+            all valid entries and notified by {COMPETITION.winnerLabel}. Matching the trees correctly is just for
+            fun and does not affect your chance of winning.
           </li>
           <li>
             The prize is {COMPETITION.prize}, subject to availability and on mutually agreed dates, excluding peak

@@ -57,6 +57,7 @@
 .progress strong { color: var(--color-deep-green, #2f4638); font-size: 18px; }
 .progressWin { color: #9c3b2e; font-weight: 600; }
 .timer { font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+.hintInline { font-size: 13px; color: var(--color-text-mid, #52605a); font-weight: 300; }
 
 .win {
   margin-top: 14px; font-size: 15px; line-height: 1.6; color: #2f4638;
