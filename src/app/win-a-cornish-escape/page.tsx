@@ -98,8 +98,9 @@ export default function Page() {
             fun and does not affect your chance of winning.
           </li>
           <li>
-            The prize is {COMPETITION.prize}, subject to availability and on mutually agreed dates, excluding peak
-            school-holiday periods. The prize is non-transferable and there is no cash alternative.
+            The prize is {COMPETITION.prize}, subject to availability and on mutually agreed dates. The stay must be
+            taken during 2027 and excludes our peak season (12 July to 9 September 2027). The prize is
+            non-transferable and there is no cash alternative.
           </li>
           <li>
             The winner will be notified by email or phone and must respond within 14 days, or a new winner may be
