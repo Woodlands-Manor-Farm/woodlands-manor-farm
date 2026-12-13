@@ -171,17 +171,25 @@ const NEARBY = [
 ];
 
 const BLOG_FEATURED = {
-  href: "/north-cornwall-christmas-tractor-run-2026/",
-  img: "/images/blog/north-cornwall-christmas-tractor-run-2026/tractor-run-lights.webp",
-  alt: "A tractor covered in colourful Christmas lights on the North Cornwall Charity Christmas Tractor Run",
-  tag: "What's on",
-  title: "North Cornwall Christmas Tractor Run 2026",
+  href: "/win-a-cornish-escape-match-the-tree-competition/",
+  img: "/images/competition/tree-5.webp",
+  alt: "A Christmas tree dressed in one of the cottages at Woodlands Manor Farm for the Match the Tree competition",
+  tag: "Competition",
+  title: "Win a Cornish Escape: Play Our Match the Tree Competition",
   excerpt:
-    "A new Cornish tradition: the North Cornwall Charity Christmas Tractor Run lights up the lanes on 5 December. Here's where to watch it near Bude, and how to join in.",
-  date: "29 Nov 2026",
+    "Match each of our seven cottage Christmas trees to the right cottage and enter our free prize draw to win three nights for four in a Cornish yurt. Closes Sunday 10 January.",
+  date: "13 Dec 2026",
 };
 
 const BLOG_SECONDARY = [
+  {
+    href: "/north-cornwall-christmas-tractor-run-2026/",
+    img: "/images/blog/north-cornwall-christmas-tractor-run-2026/tractor-run-lights.webp",
+    alt: "A tractor covered in colourful Christmas lights on the North Cornwall Charity Christmas Tractor Run",
+    tag: "What's on",
+    title: "North Cornwall Christmas Tractor Run 2026",
+    date: "29 Nov 2026",
+  },
   {
     href: "/christmas-in-bude-2026/",
     img: "/images/blog/pre-christmas-celebrations-bude/festive-light-trail.webp",
@@ -189,14 +197,6 @@ const BLOG_SECONDARY = [
     tag: "What's on",
     title: "Christmas in Bude 2026: What's On",
     date: "22 Nov 2026",
-  },
-  {
-    href: "/pre-christmas-celebrations-bude/",
-    img: "/images/blog/pre-christmas-celebrations-bude/winter-woodland-walk.webp",
-    alt: "Golden winter light through the woodland on a walk near Woodlands Manor Farm, Bude",
-    tag: "Festive",
-    title: "Pre-Christmas Celebrations in Bude for Family and Friends",
-    date: "30 Oct 2026",
   },
 ];
 
