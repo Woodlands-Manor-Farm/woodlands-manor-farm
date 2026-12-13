@@ -137,7 +137,7 @@ export function TreeMatchGame() {
       {/* Entry form */}
       {allAnswered && !entered && (
         <form className={styles.form} onSubmit={submitEntry}>
-          <h3 className={styles.formTitle}>All seven matched — enter the draw 🎄</h3>
+          <h3 className={styles.formTitle}>Last step — enter the prize draw 🎄</h3>
           <p className={styles.formLead}>
             Pop your details in below and you&rsquo;re in. The winner is drawn at random, and we&rsquo;ll reveal the
             correct answers when we announce it on {COMPETITION.winnerLabel}.
