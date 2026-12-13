@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Jost, Playfair_Display } from "next/font/google";
+import Link from "next/link";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ChatWidget } from "@/components/marketing/chat-widget";
@@ -67,8 +68,34 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-GB" className={`${playfair.variable} ${jost.variable}`}>
       <body className="bg-[var(--color-cream)] text-[var(--color-text-dark)]">
         <StructuredData />
+        <Link
+          href="/win-a-cornish-escape/"
+          style={{
+            position: "fixed",
+            top: 0,
+            left: 0,
+            right: 0,
+            zIndex: 250,
+            height: 40,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            background: "#24362b",
+            color: "#f7f4ef",
+            fontSize: 13,
+            textDecoration: "none",
+            padding: "0 16px",
+            whiteSpace: "nowrap",
+            overflow: "hidden",
+          }}
+        >
+          <span>
+            🎄&nbsp; <strong style={{ color: "#e9c46a" }}>WIN a yurt break</strong> &mdash; play our Christmas tree
+            game&nbsp;<span style={{ textDecoration: "underline" }}>→</span>
+          </span>
+        </Link>
         <Header />
-        <main>{children}</main>
+        <main style={{ paddingTop: 40 }}>{children}</main>
         <Footer />
         <NewsletterPopup />
         <ChatWidget />
