@@ -4,10 +4,10 @@ import { scoreGuesses, type GuessMap } from "@/lib/competition-key";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// Brevo list for the competition. Not secret (the newsletter route hard-codes
-// list 3 the same way). TODO: set this to the list Ruth creates in Brevo
-// ("Christmas Competition 2026"). The winner is drawn at random from this list.
-const LIST_ENTRANTS = 0;
+// Brevo list for the competition ("Christmas Competition 2026", list #8).
+// The winner is drawn at random from this list. Not secret (the newsletter
+// route hard-codes list 3 the same way).
+const LIST_ENTRANTS = 8;
 // The existing Woodlands newsletter list (the newsletter route uses list 3).
 // Entrants who tick the optional marketing box are added here too.
 const NEWSLETTER_LIST = 3;
