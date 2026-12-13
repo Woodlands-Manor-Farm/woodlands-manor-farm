@@ -15,7 +15,8 @@ export function TreeMatchGame() {
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
-  const [consent, setConsent] = useState(false);
+  const [acceptTerms, setAcceptTerms] = useState(false);
+  const [marketing, setMarketing] = useState(false);
   const [entering, setEntering] = useState(false);
   const [entered, setEntered] = useState<null | { correct: number; total: number }>(null);
   const [enterError, setEnterError] = useState<string | null>(null);
@@ -39,7 +40,7 @@ export function TreeMatchGame() {
       const res = await fetch("/api/competition/enter", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ fullName, email, phone, consent, guesses }),
+        body: JSON.stringify({ fullName, email, phone, acceptTerms, marketing, guesses }),
       });
       const data = await res.json();
       if (!res.ok) {
@@ -156,11 +157,17 @@ export function TreeMatchGame() {
             <input type="tel" value={phone} onChange={(e) => setPhone(e.target.value)} autoComplete="tel" />
           </label>
           <label className={styles.consent}>
-            <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} required />
+            <input type="checkbox" checked={acceptTerms} onChange={(e) => setAcceptTerms(e.target.checked)} required />
             <span>
-              I&rsquo;m 18 or over and happy to receive news and offers from Woodlands Manor Farm. I&rsquo;ve read the{" "}
-              <a href="#terms">competition terms</a> and{" "}
-              <a href="/privacy/" target="_blank" rel="noreferrer">privacy policy</a>. You can unsubscribe any time.
+              I&rsquo;m 18 or over and accept the <a href="#terms">competition terms</a> and{" "}
+              <a href="/privacy/" target="_blank" rel="noreferrer">privacy policy</a>. <em>(required)</em>
+            </span>
+          </label>
+          <label className={styles.consent}>
+            <input type="checkbox" checked={marketing} onChange={(e) => setMarketing(e.target.checked)} />
+            <span>
+              Yes please, keep me up to date with news and offers from Woodlands Manor Farm. You can unsubscribe any
+              time. <em>(optional)</em>
             </span>
           </label>
           {enterError && <p className={styles.error}>{enterError}</p>}
