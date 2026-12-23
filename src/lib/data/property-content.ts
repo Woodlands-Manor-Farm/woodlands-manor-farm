@@ -354,7 +354,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Vaulted beams · Couples' retreat",
     subtitle: "Ivy-clad stone retreat, sleeps 2 + cot",
     description:
-      "An ivy-clad Cornish stone cottage with vaulted beams, a super-king bedroom, and valley views. Built for couples or a small family wanting peace and quiet, with everything the farm has to offer just a stroll across the courtyard.",
+      "An ivy-clad Cornish stone converted coach house with vaulted beams, a super-king bedroom, and valley views. Built for couples or a small family wanting peace and quiet, with everything the farm has to offer just a stroll across the courtyard.",
     gallery: [
       { src: "/images/the-coach-house/coach-exterior.jpg", alt: "The Coach House, ivy-clad Cornish stone exterior" },
       { src: "/images/the-coach-house/coach-garden.jpg", alt: "The Coach House garden and stone steps with valley views" },
