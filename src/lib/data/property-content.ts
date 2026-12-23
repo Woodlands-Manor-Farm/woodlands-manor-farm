@@ -270,6 +270,13 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         ],
       },
       {
+        title: "Outdoor area",
+        items: [
+          "Secluded picnic tables in the valley-view courtyard, for outdoor dining",
+          "A sunken garden with a stone table & chairs",
+        ],
+      },
+      {
         title: "First floor, 3 bedrooms",
         items: [
           "Bedroom 1, king-size bed with ensuite bathroom",
@@ -334,6 +341,13 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
           "Open-plan kitchen, diner & lounge",
           "Dining table seats 4",
           "Secret bookcase door to Jasmine, book both cottages together to sleep 10",
+        ],
+      },
+      {
+        title: "Outdoor area",
+        items: [
+          "Secluded picnic tables in the valley-view courtyard, for outdoor dining",
+          "A sunken garden with a stone table & chairs",
         ],
       },
       {
