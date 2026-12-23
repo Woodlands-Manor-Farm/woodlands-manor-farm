@@ -289,7 +289,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Single level · Secret bookcase door",
     subtitle: "All on one level, sleeps 4 + cot",
     description:
-      "Thick stone walls, a bright and comfortable lounge, and a country-style kitchen, all on one level, with two bedrooms and two bathrooms. Lavender sleeps four on its own, or opens through a secret bookcase door into Jasmine when both cottages are booked together to sleep ten.",
+      "Thick stone walls, a bright, comfortable kitchen-diner-lounge. All on one level, with two bedrooms and two bathrooms. Lavender sleeps four on its own, or opens through a secret bookcase door into Jasmine when both cottages are booked together to sleep ten.",
     gallery: [
       { src: "/images/lavender-cottage/lavender-exterior.jpg", alt: "Lavender Cottage exterior, stone cottage with the Lavender Cottage sign at Woodlands Manor Farm, Bude" },
       { src: "/images/lavender-cottage/lavender-lounge.jpg", alt: "Lavender Cottage open-plan lounge with teal sofa and dining table" },
