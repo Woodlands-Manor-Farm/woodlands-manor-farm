@@ -367,7 +367,6 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     amenities: [
       "Vaulted beams",
       "Super-king bed",
-      "Private garden",
       "Indoor pool access",
       "Games room access",
       "Wood burner",
@@ -391,7 +390,6 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
           "Lounge area with wood burner & Smart TV",
           "Electric oven, dishwasher, fridge/freezer",
           "Dining table seats 2",
-          "Private patio garden",
         ],
       },
       {
