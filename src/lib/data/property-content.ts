@@ -33,6 +33,7 @@ const GOOD_TO_KNOW_COL = {
   items: [
     "Ample private parking on site",
     "Electric vehicle charger available",
+    "Laundry on site",
     "Short breaks available out of season",
     "No smoking throughout",
     `Well-behaved dogs welcome, ${DOG_POLICY.charge}. ${DOG_POLICY.additionalDogs}`,
