@@ -338,9 +338,9 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "Bedrooms & bathrooms, same level",
         items: [
-          "Bedroom 1, king-size bed",
-          "Bedroom 2, twin beds",
-          "Two bathrooms, on the same level as the bedrooms and living space",
+          "Bedroom 1, king-size bed & en-suite bathroom with bath",
+          "Bedroom 2, king-size (zip & link — can be made up as a king-size or twins)",
+          "Bathroom 2, shower, WC & wash basin",
         ],
       },
       GOOD_TO_KNOW_COL,
