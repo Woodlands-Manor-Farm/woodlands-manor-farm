@@ -462,8 +462,8 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "Bedrooms",
         items: [
-          "Bedroom 1, super king-size (zip & link — can be made up as a super-king or twins)",
-          "Bedroom 2, super king-size (zip & link — can be made up as a super-king or twins)",
+          "Bedroom 1, king-size zip & link bed, made up as a super-king or twins",
+          "Bedroom 2, king-size zip & link bed, made up as a super-king or twins",
           "Cot & highchair on request",
         ],
       },
