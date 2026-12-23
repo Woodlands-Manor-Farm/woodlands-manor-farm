@@ -224,7 +224,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Light-filled · Garden views",
     subtitle: "A bright, family-sized cottage, sleeps 6 + cots",
     description:
-      "Light-filled rooms, a wood burner, and three double bedrooms upstairs. A secret bookcase door in the ground-floor kitchen connects to Lavender Cottage: book Jasmine for six guests, or both cottages together to sleep ten. A generous kitchen-diner and beautiful views across the valley complete the stay.",
+      "Light-filled rooms, a wood burner, and three king-size bedrooms upstairs. A secret bookcase door in the ground-floor kitchen connects to Lavender Cottage: book Jasmine for six guests, or both cottages together to sleep ten. A generous kitchen-diner and beautiful views across the valley complete the stay.",
     gallery: [
       { src: "/images/jasmine-cottage/jasmine-exterior.jpg", alt: "Jasmine Cottage exterior, stone barn conversion at Woodlands Manor Farm, Bude" },
       { src: "/images/jasmine-cottage/jasmine-lounge.jpg", alt: "Open-plan lounge and dining at Jasmine Cottage with stone fireplace" },
@@ -273,7 +273,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         items: [
           "Bedroom 1, king-size bed with ensuite bathroom",
           "Bedroom 2, king-size link bed, so can be made into a twin if required",
-          "Bedroom 3, double bed",
+          "Bedroom 3, king-size bed",
           "Family bathroom with bath & shower over",
           "Separate WC",
         ],
