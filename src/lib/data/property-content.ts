@@ -196,10 +196,9 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         items: [
           "Entrance hall with coat & boot storage",
           "Main lounge with stone fireplace & wood burner",
-          "Second lounge with Smart TV, quiet escape",
           "Farmhouse kitchen with electric oven, hob, dishwasher, fridge/freezer",
           "Dining area seating 8",
-          "Bedroom 1, double bed",
+          "Bedroom 1, King-size bed",
           "Downstairs bathroom",
           "Direct access to private courtyard garden",
         ],
