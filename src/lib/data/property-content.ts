@@ -338,7 +338,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "Bedrooms & bathrooms, same level",
         items: [
-          "Bedroom 1, king-size double",
+          "Bedroom 1, king-size bed",
           "Bedroom 2, twin beds",
           "Two bathrooms, on the same level as the bedrooms and living space",
         ],
@@ -397,7 +397,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "First floor",
         items: [
-          "Master bedroom, super king-size double",
+          "Master bedroom, super king-size (zip & link — can be made up as a super-king or twins)",
           "En-suite shower room with WC and basin, no bath",
           "Vaulted ceiling with exposed beams",
         ],
@@ -413,7 +413,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Single-storey · Light & airy",
     subtitle: "Single-storey conversion, sleeps 4 + cots",
     description:
-      "A beautiful and airy single-storey conversion with an arched front door, jacuzzi bath, private patio and views down the valley. Two double bedrooms, both with en-suite bathrooms, and an open-plan living space flooded with light. Stables is a firm favourite with all our guests.",
+      "A beautiful and airy single-storey conversion with an arched front door, jacuzzi bath, private patio and views down the valley. Two super-king bedrooms (zip & link, so they can be twins too), and an open-plan living space flooded with light. Stables is a firm favourite with all our guests.",
     gallery: [
       { src: "/images/the-stables/stables-exterior-pond.jpg", alt: "The Stables, single-storey stone conversion overlooking the pond at Woodlands Manor Farm, Bude" },
       { src: "/images/the-stables/stables-exterior.jpg", alt: "The Stables exterior with its stone patio" },
@@ -456,7 +456,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
           "Open-plan kitchen, dining and living room",
           "Electric oven, dishwasher, fridge/freezer",
           "Wood burner & Smart TV in lounge",
-          "Two double bedrooms",
+          "Two super-king bedrooms",
           "Family bathroom with jacuzzi bath & shower",
           "All on one level, minimal steps",
           "Arched front door with valley views",
@@ -465,8 +465,8 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "Bedrooms",
         items: [
-          "Bedroom 1, king-size double",
-          "Bedroom 2, twin beds (zip & link, can be made into a super-king)",
+          "Bedroom 1, super king-size (zip & link — can be made up as a super-king or twins)",
+          "Bedroom 2, super king-size (zip & link — can be made up as a super-king or twins)",
           "Cot & highchair on request",
         ],
       },
@@ -527,7 +527,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "Bedroom & bathroom, ground floor",
         items: [
-          "Master bedroom, king-size double",
+          "Master bedroom, king-size bed",
           "Bathroom with bath, shower, WC, basin",
         ],
       },
