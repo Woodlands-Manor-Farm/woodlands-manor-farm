@@ -369,7 +369,6 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       "Super-king bed",
       "Indoor pool access",
       "Games room access",
-      "Wood burner",
       "Super-fast WiFi",
       "Dogs welcome",
       "Welcome basket",
@@ -381,22 +380,22 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         author: "Max, Airbnb, 2026",
       },
     ],
-    facilityChips: SHARED_FACILITIES,
+    facilityChips: SHARED_FACILITIES.filter((f) => f.label !== "Wood burner"),
     detailColumns: [
       {
         title: "Ground floor",
         items: [
           "Open-plan kitchen-diner with vaulted beams",
-          "Lounge area with wood burner & Smart TV",
+          "Lounge area with Smart TV",
           "Electric oven, dishwasher, fridge/freezer",
           "Dining table seats 2",
+          "Bathroom with shower, WC & wash basin",
         ],
       },
       {
         title: "First floor",
         items: [
           "Master bedroom, super king-size (zip & link — can be made up as a super-king or twins)",
-          "En-suite shower room with WC and basin, no bath",
           "Vaulted ceiling with exposed beams",
         ],
       },
