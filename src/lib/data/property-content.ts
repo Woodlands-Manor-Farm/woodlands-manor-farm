@@ -153,7 +153,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Stone fireplace · 17th-century walls",
     subtitle: "Two lounges and a stone fireplace, sleeps 8 + cots",
     description:
-      "A characterful, comfortable cottage with a beautiful stone fireplace, beamed ceilings, and two separate lounges that give plenty of breathing room when the family wants to spread out. A double bedroom and bathroom are downstairs, with another double bedroom, two twin bedrooms and a bathroom upstairs. Direct access to the courtyard garden, with the indoor pool just a few steps away.",
+      "A characterful, comfortable cottage with a beautiful stone fireplace, beamed ceilings, and two separate lounges that give plenty of breathing room when the family wants to spread out. A king-size bedroom and bathroom are downstairs, with another king-size bedroom, two twin bedrooms and a bathroom upstairs. Direct access to the courtyard garden, with the indoor pool just a few steps away.",
     gallery: [
       { src: "/images/rose-cottage/rose-exterior.jpg", alt: "Rose Cottage exterior, converted stone barn at Woodlands Manor Farm, Bude" },
       { src: "/images/rose-cottage/rose-exterior-dining.jpg", alt: "Rose Cottage patio with outdoor dining and rolling valley views" },
