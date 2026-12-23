@@ -391,6 +391,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
           "Electric oven, dishwasher, fridge/freezer",
           "Dining table seats 2",
           "Bathroom with shower, WC & wash basin",
+          "Dedicated outdoor picnic table & lawn area opposite, accessed from the courtyard",
         ],
       },
       {
