@@ -266,8 +266,6 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
           "Open-plan kitchen-diner with electric oven, dishwasher, fridge/freezer",
           "Secret bookcase door to Lavender, book both cottages together to sleep 10",
           "Lounge with wood burner & Smart TV",
-          "Cloakroom WC",
-          "French doors to private patio",
         ],
       },
       {
