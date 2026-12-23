@@ -33,6 +33,7 @@ const GOOD_TO_KNOW_COL = {
   items: [
     "Ample private parking on site",
     "Electric vehicle charger available",
+    "On-site laundry with washing machine & dryer",
     "Short breaks available out of season",
     "No smoking throughout",
     `Well-behaved dogs welcome, ${DOG_POLICY.charge}. ${DOG_POLICY.additionalDogs}`,
@@ -65,8 +66,8 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       { src: "/images/the-manor-house/manor-aga.jpg", alt: "The four-oven blue AGA range set in the brick chimney breast" },
       { src: "/images/the-manor-house/manor-conservatory.jpg", alt: "Conservatory with summer flowers" },
       { src: "/images/the-manor-house/manor-conservatory-view.jpg", alt: "Conservatory kitchen island looking out over the Coombe Valley" },
-      { src: "/images/the-manor-house/manor-bedroom-bluebell.jpg", alt: "Bluebell bedroom, super king-size double" },
-      { src: "/images/the-manor-house/manor-bedroom-front.jpg", alt: "Front double bedroom with original beams" },
+      { src: "/images/the-manor-house/manor-bedroom-bluebell.jpg", alt: "Bluebell bedroom, super king-size" },
+      { src: "/images/the-manor-house/manor-bedroom-front.jpg", alt: "Front super king-size bedroom with original beams" },
       { src: "/images/the-manor-house/manor-twin-middle.jpg", alt: "Twin bedroom with cast-iron bedsteads" },
       { src: "/images/the-manor-house/manor-twin-front.jpg", alt: "Twin bedroom with iron bedstead and countryside views" },
       { src: "/images/the-manor-house/manor-bathroom.jpg", alt: "Manor House bathroom with black roll-top bath and beamed walls" },
@@ -133,12 +134,12 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
           "Bedroom 1, twin beds",
           "Bedroom 2, twin beds (leading from bedroom 1)",
           "Bathroom 1, bath, shower cubicle, WC & wash basin",
-          "Bedroom 3, super king-size (6ft) double",
+          "Bedroom 3, super king-size (6ft)",
           "Bathroom 2, bath, shower cubicle, WC & wash basin",
-          "Bedroom 4, super king-size (6ft) double",
+          "Bedroom 4, super king-size (6ft)",
           "Bedroom 5, twin beds",
           "Bedroom 6, twin beds",
-          "Bathroom 3, bath, WC & wash basin",
+          "Bathroom 3, shower & wash basin",
           "All bedrooms: romantic bedsteads & crisp white linen",
         ],
       },
@@ -153,7 +154,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Stone fireplace · 17th-century walls",
     subtitle: "Two lounges and a stone fireplace, sleeps 8 + cots",
     description:
-      "A characterful, comfortable cottage with a beautiful stone fireplace, beamed ceilings, and two separate lounges that give plenty of breathing room when the family wants to spread out. A double bedroom and bathroom are downstairs, with another double bedroom, two twin bedrooms and a bathroom upstairs. Direct access to the courtyard garden, with the indoor pool just a few steps away.",
+      "A characterful, comfortable cottage with a beautiful stone fireplace, beamed ceilings, and two separate lounges that give plenty of breathing room when the family wants to spread out. A king-size bedroom and bathroom are downstairs, with another king-size bedroom, two twin bedrooms and a bathroom upstairs. Direct access to the courtyard garden, with the indoor pool just a few steps away.",
     gallery: [
       { src: "/images/rose-cottage/rose-exterior.jpg", alt: "Rose Cottage exterior, converted stone barn at Woodlands Manor Farm, Bude" },
       { src: "/images/rose-cottage/rose-exterior-dining.jpg", alt: "Rose Cottage patio with outdoor dining and rolling valley views" },
@@ -163,8 +164,8 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       { src: "/images/rose-cottage/rose-kitchen.jpg", alt: "Rose Cottage kitchen with wooden units against the stone wall" },
       { src: "/images/rose-cottage/rose-dining.jpg", alt: "Rose Cottage dining area beside the stone fireplace" },
       { src: "/images/rose-cottage/rose-bedroom-four-poster.jpg", alt: "Four-poster bedroom at Rose Cottage" },
-      { src: "/images/rose-cottage/rose-bedroom-double.jpg", alt: "Double bedroom at Rose Cottage with four-poster bed" },
-      { src: "/images/rose-cottage/rose-bedroom-pink.jpg", alt: "Double bedroom at Rose Cottage with a pink colour scheme" },
+      { src: "/images/rose-cottage/rose-bedroom-double.jpg", alt: "King-size bedroom at Rose Cottage with four-poster bed" },
+      { src: "/images/rose-cottage/rose-bedroom-pink.jpg", alt: "King-size bedroom at Rose Cottage with a pink colour scheme" },
       { src: "/images/rose-cottage/rose-twin.jpg", alt: "Twin bedroom at Rose Cottage" },
       { src: "/images/rose-cottage/rose-twin-pink.jpg", alt: "Second twin bedroom at Rose Cottage with pink furnishings" },
       { src: "/images/rose-cottage/rose-bathroom.jpg", alt: "Rose Cottage bathroom with bath and green tiling" },
@@ -196,10 +197,9 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         items: [
           "Entrance hall with coat & boot storage",
           "Main lounge with stone fireplace & wood burner",
-          "Second lounge with Smart TV, quiet escape",
           "Farmhouse kitchen with electric oven, hob, dishwasher, fridge/freezer",
           "Dining area seating 8",
-          "Bedroom 1, double bed",
+          "Bedroom 1, King-size bed",
           "Downstairs bathroom",
           "Direct access to private courtyard garden",
         ],
@@ -207,10 +207,11 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "First floor, 3 bedrooms",
         items: [
-          "Bedroom 2, double bed",
+          "Bedroom 2, King-size bed",
           "Bedroom 3, twin beds",
           "Bedroom 4, twin beds",
           "Upstairs bathroom",
+          "Second lounge with Smart TV, quiet escape",
         ],
       },
       GOOD_TO_KNOW_COL,
@@ -224,7 +225,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Light-filled · Garden views",
     subtitle: "A bright, family-sized cottage, sleeps 6 + cots",
     description:
-      "Light-filled rooms, a wood burner, and three double bedrooms upstairs. A secret bookcase door in the ground-floor kitchen connects to Lavender Cottage: book Jasmine for six guests, or both cottages together to sleep ten. A generous kitchen-diner and beautiful views across the valley complete the stay.",
+      "Light-filled rooms, a wood burner, and three king-size bedrooms upstairs. A secret bookcase door in the ground-floor kitchen connects to Lavender Cottage: book Jasmine for six guests, or both cottages together to sleep ten. A generous kitchen-diner and beautiful views across the valley complete the stay.",
     gallery: [
       { src: "/images/jasmine-cottage/jasmine-exterior.jpg", alt: "Jasmine Cottage exterior, stone barn conversion at Woodlands Manor Farm, Bude" },
       { src: "/images/jasmine-cottage/jasmine-lounge.jpg", alt: "Open-plan lounge and dining at Jasmine Cottage with stone fireplace" },
@@ -233,8 +234,8 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       { src: "/images/jasmine-cottage/jasmine-kitchen.jpg", alt: "Jasmine Cottage kitchen with wooden units and island" },
       { src: "/images/jasmine-cottage/jasmine-kitchen-bookcase.jpg", alt: "Secret bookcase door in Jasmine Cottage's ground-floor kitchen connecting to Lavender" },
       { src: "/images/jasmine-cottage/jasmine-bedroom-master.jpg", alt: "Master bedroom at Jasmine Cottage" },
-      { src: "/images/jasmine-cottage/jasmine-bedroom-master-2.jpg", alt: "A second double bedroom at Jasmine Cottage" },
-      { src: "/images/jasmine-cottage/jasmine-bedroom-double.jpg", alt: "Double bedroom at Jasmine Cottage" },
+      { src: "/images/jasmine-cottage/jasmine-bedroom-master-2.jpg", alt: "A second king-size bedroom at Jasmine Cottage" },
+      { src: "/images/jasmine-cottage/jasmine-bedroom-double.jpg", alt: "King-size bedroom at Jasmine Cottage" },
       { src: "/images/jasmine-cottage/jasmine-bathroom.jpg", alt: "Jasmine Cottage bathroom" },
       { src: "/images/jasmine-cottage/jasmine-ensuite.jpg", alt: "En-suite shower room at Jasmine Cottage" },
       { src: "/images/jasmine-cottage/jasmine-exterior-2.jpg", alt: "Jasmine Cottage front door" },
@@ -266,16 +267,14 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
           "Open-plan kitchen-diner with electric oven, dishwasher, fridge/freezer",
           "Secret bookcase door to Lavender, book both cottages together to sleep 10",
           "Lounge with wood burner & Smart TV",
-          "Cloakroom WC",
-          "French doors to private patio",
         ],
       },
       {
         title: "First floor, 3 bedrooms",
         items: [
-          "Bedroom 1, double bed with garden views",
-          "Bedroom 2, double bed",
-          "Bedroom 3, double bed",
+          "Bedroom 1, king-size bed with ensuite bathroom",
+          "Bedroom 2, king-size link bed, so can be made into a twin if required",
+          "Bedroom 3, king-size bed",
           "Family bathroom with bath & shower over",
           "Separate WC",
         ],
@@ -291,14 +290,14 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Single level · Secret bookcase door",
     subtitle: "All on one level, sleeps 4 + cot",
     description:
-      "Thick stone walls, a bright and comfortable lounge, and a country-style kitchen, all on one level, with two bedrooms and two bathrooms. Lavender sleeps four on its own, or opens through a secret bookcase door into Jasmine when both cottages are booked together to sleep ten.",
+      "Thick stone walls, a bright, comfortable kitchen-diner-lounge. All on one level, with two bedrooms and two bathrooms. Lavender sleeps four on its own, or opens through a secret bookcase door into Jasmine when both cottages are booked together to sleep ten.",
     gallery: [
       { src: "/images/lavender-cottage/lavender-exterior.jpg", alt: "Lavender Cottage exterior, stone cottage with the Lavender Cottage sign at Woodlands Manor Farm, Bude" },
       { src: "/images/lavender-cottage/lavender-lounge.jpg", alt: "Lavender Cottage open-plan lounge with teal sofa and dining table" },
       { src: "/images/lavender-cottage/lavender-kitchen-diner.jpg", alt: "Lavender Cottage kitchen-diner with country-style units" },
       { src: "/images/lavender-cottage/lavender-kitchen.jpg", alt: "Lavender Cottage kitchen with electric oven and hob" },
       { src: "/images/lavender-cottage/lavender-bedroom-master.jpg", alt: "Master bedroom at Lavender Cottage" },
-      { src: "/images/lavender-cottage/lavender-bedroom-double.jpg", alt: "Double bedroom at Lavender Cottage" },
+      { src: "/images/lavender-cottage/lavender-bedroom-double.jpg", alt: "King-size bedroom at Lavender Cottage" },
       { src: "/images/lavender-cottage/lavender-twin.jpg", alt: "Twin bedroom at Lavender Cottage" },
       { src: "/images/lavender-cottage/lavender-bathroom.jpg", alt: "Lavender Cottage bathroom with corner shower" },
       { src: "/images/lavender-cottage/lavender-ensuite.jpg", alt: "En-suite at Lavender Cottage with colourful tiled bath" },
@@ -332,7 +331,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         title: "Ground floor",
         items: [
           "Country-style kitchen with electric oven, dishwasher, fridge/freezer",
-          "Cosy lounge with Smart TV",
+          "Open-plan kitchen, diner & lounge",
           "Dining table seats 4",
           "Secret bookcase door to Jasmine, book both cottages together to sleep 10",
         ],
@@ -340,9 +339,9 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "Bedrooms & bathrooms, same level",
         items: [
-          "Bedroom 1, king-size double",
-          "Bedroom 2, twin beds",
-          "Two bathrooms, on the same level as the bedrooms and living space",
+          "Bedroom 1, king-size bed & en-suite bathroom with bath",
+          "Bedroom 2, king-size (zip & link — can be made up as a king-size or twins)",
+          "Bathroom 2, shower, WC & wash basin",
         ],
       },
       GOOD_TO_KNOW_COL,
@@ -356,7 +355,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Vaulted beams · Couples' retreat",
     subtitle: "Ivy-clad stone retreat, sleeps 2 + cot",
     description:
-      "An ivy-clad Cornish stone cottage with vaulted beams, a super-king bedroom, and valley views. Built for couples or a small family wanting peace and quiet, with everything the farm has to offer just a stroll across the courtyard.",
+      "An ivy-clad Cornish stone converted coach house with vaulted beams, a super-king bedroom, and valley views. Built for couples or a small family wanting peace and quiet, with everything the farm has to offer just a stroll across the courtyard.",
     gallery: [
       { src: "/images/the-coach-house/coach-exterior.jpg", alt: "The Coach House, ivy-clad Cornish stone exterior" },
       { src: "/images/the-coach-house/coach-garden.jpg", alt: "The Coach House garden and stone steps with valley views" },
@@ -369,10 +368,8 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     amenities: [
       "Vaulted beams",
       "Super-king bed",
-      "Private garden",
       "Indoor pool access",
       "Games room access",
-      "Wood burner",
       "Super-fast WiFi",
       "Dogs welcome",
       "Welcome basket",
@@ -384,23 +381,22 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         author: "Max, Airbnb, 2026",
       },
     ],
-    facilityChips: SHARED_FACILITIES,
+    facilityChips: SHARED_FACILITIES.filter((f) => f.label !== "Wood burner"),
     detailColumns: [
       {
         title: "Ground floor",
         items: [
           "Open-plan kitchen-diner with vaulted beams",
-          "Lounge area with wood burner & Smart TV",
+          "Lounge area with Smart TV",
           "Electric oven, dishwasher, fridge/freezer",
           "Dining table seats 2",
-          "Private patio garden",
+          "Bathroom with shower, WC & wash basin",
         ],
       },
       {
         title: "First floor",
         items: [
-          "Master bedroom, super king-size double",
-          "En-suite shower room with WC and basin, no bath",
+          "Master bedroom, king-size zip & link bed, made up as a super-king or twins",
           "Vaulted ceiling with exposed beams",
         ],
       },
@@ -415,7 +411,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
     tag: "Single-storey · Light & airy",
     subtitle: "Single-storey conversion, sleeps 4 + cots",
     description:
-      "A beautiful and airy single-storey conversion with an arched front door, jacuzzi bath, private patio and views down the valley. Two double bedrooms, both with en-suite bathrooms, and an open-plan living space flooded with light. Stables is a firm favourite with all our guests.",
+      "A beautiful and airy single-storey conversion with an arched front door, jacuzzi bath, private patio and views down the valley. Two super-king bedrooms (zip & link, so they can be twins too), and an open-plan living space flooded with light. Stables is a firm favourite with all our guests.",
     gallery: [
       { src: "/images/the-stables/stables-exterior-pond.jpg", alt: "The Stables, single-storey stone conversion overlooking the pond at Woodlands Manor Farm, Bude" },
       { src: "/images/the-stables/stables-exterior.jpg", alt: "The Stables exterior with its stone patio" },
@@ -456,9 +452,9 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         title: "Layout",
         items: [
           "Open-plan kitchen, dining and living room",
-          "Electric oven, dishwasher, fridge/freezer",
+          "Electric oven, dishwasher, fridge/freezer, washing machine",
           "Wood burner & Smart TV in lounge",
-          "Two double bedrooms",
+          "Two super-king bedrooms",
           "Family bathroom with jacuzzi bath & shower",
           "All on one level, minimal steps",
           "Arched front door with valley views",
@@ -467,8 +463,8 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "Bedrooms",
         items: [
-          "Bedroom 1, king-size double",
-          "Bedroom 2, twin beds (zip & link, can be made into a super-king)",
+          "Bedroom 1, king-size zip & link bed, made up as a super-king or twins",
+          "Bedroom 2, king-size zip & link bed, made up as a super-king or twins",
           "Cot & highchair on request",
         ],
       },
@@ -521,7 +517,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         title: "Ground floor",
         items: [
           "Snug lounge with wood burner & Smart TV",
-          "Compact kitchen with electric oven, dishwasher, fridge/freezer",
+          "Country kitchen with electric oven, dishwasher, fridge/freezer",
           "Dining for 2",
           "Private patio garden",
         ],
@@ -529,7 +525,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "Bedroom & bathroom, ground floor",
         items: [
-          "Master bedroom, king-size double",
+          "Master bedroom, king-size bed",
           "Bathroom with bath, shower, WC, basin",
         ],
       },
