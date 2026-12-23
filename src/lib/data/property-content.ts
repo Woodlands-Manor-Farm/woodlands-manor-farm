@@ -271,8 +271,8 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
       {
         title: "First floor, 3 bedrooms",
         items: [
-          "Bedroom 1, double bed with garden views",
-          "Bedroom 2, double bed",
+          "Bedroom 1, king-size bed with ensuite bathroom",
+          "Bedroom 2, king-size link bed, so can be made into a twin if required",
           "Bedroom 3, double bed",
           "Family bathroom with bath & shower over",
           "Separate WC",
