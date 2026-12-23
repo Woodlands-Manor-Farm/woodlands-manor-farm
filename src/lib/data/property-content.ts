@@ -516,7 +516,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         title: "Ground floor",
         items: [
           "Snug lounge with wood burner & Smart TV",
-          "Compact kitchen with electric oven, dishwasher, fridge/freezer",
+          "Country kitchen with electric oven, dishwasher, fridge/freezer",
           "Dining for 2",
           "Private patio garden",
         ],
