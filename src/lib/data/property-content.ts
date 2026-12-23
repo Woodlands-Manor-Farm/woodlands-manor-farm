@@ -451,7 +451,7 @@ export const PROPERTY_CONTENT: Record<string, PropertyPageData> = {
         title: "Layout",
         items: [
           "Open-plan kitchen, dining and living room",
-          "Electric oven, dishwasher, fridge/freezer",
+          "Electric oven, dishwasher, fridge/freezer, washing machine",
           "Wood burner & Smart TV in lounge",
           "Two super-king bedrooms",
           "Family bathroom with jacuzzi bath & shower",
