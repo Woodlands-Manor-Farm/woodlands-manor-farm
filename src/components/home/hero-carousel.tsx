@@ -81,7 +81,7 @@ export function HeroCarousel() {
           Holiday cottages &amp; yurts · Bude, Cornwall
         </p>
         <h1 className={styles.heroHeadline}>
-          Wake up on a <em>Cornish farm.</em>
+          Wake up in a peaceful <em>Cornish&nbsp;valley.</em>
         </h1>
         <p className={styles.heroBody}>
           Seven cottages and two yurts with a heated indoor pool, friendly animals to feed, and the
