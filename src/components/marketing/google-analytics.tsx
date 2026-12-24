@@ -94,9 +94,9 @@ export function GoogleAnalytics() {
   return (
     <section aria-labelledby="cookie-choice-title" className="fixed bottom-2 right-2 z-[600] w-[calc(100%-1rem)] max-w-md rounded-lg border border-[var(--color-deep-green)] bg-[var(--color-cream)] p-3 sm:bottom-4 sm:right-4 sm:w-[calc(100%-2rem)] sm:p-5 text-[var(--color-text-dark)] shadow-xl">
       <h2 id="cookie-choice-title" ref={heading} tabIndex={-1} className="font-serif text-base outline-none sm:text-xl">Your cookie choices</h2>
-      <p className="my-1.5 text-[13px] leading-[1.45] sm:my-3 sm:text-sm sm:leading-6">May we use Google Analytics cookies to understand how our website is used? You can change your choice in Cookie settings at any time. <Link href="/privacy/" className="underline">Privacy policy</Link></p>
+      <p className="my-1.5 text-[13px] leading-[1.45] sm:my-3 sm:text-sm sm:leading-6">May we use Google Analytics cookies to see how our website is used, and Meta (Facebook) cookies to measure and improve our advertising? You can change your choice in Cookie settings at any time. <Link href="/privacy/" className="underline">Privacy policy</Link></p>
       <div className="flex gap-2 sm:gap-3">
-        <button type="button" onClick={() => choose("accepted")} className="rounded border border-[var(--color-deep-green)] min-h-11 flex-1 px-3 py-2 text-sm hover:bg-white sm:min-h-0 sm:flex-none sm:px-4">Accept analytics</button>
+        <button type="button" onClick={() => choose("accepted")} className="rounded border border-[var(--color-deep-green)] min-h-11 flex-1 px-3 py-2 text-sm hover:bg-white sm:min-h-0 sm:flex-none sm:px-4">Accept</button>
         <button type="button" onClick={() => choose("declined")} className="rounded border border-[var(--color-deep-green)] min-h-11 flex-1 px-3 py-2 text-sm hover:bg-white sm:min-h-0 sm:flex-none sm:px-4">Necessary only</button>
       </div>
     </section>

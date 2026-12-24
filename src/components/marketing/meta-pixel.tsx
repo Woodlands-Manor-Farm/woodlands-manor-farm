@@ -42,6 +42,8 @@ function applyChoice(choice: AnalyticsChoice | null) {
   const allowed = choice === "accepted" && isProductionHost(window.location.hostname);
 
   if (!allowed || !id) {
+    // Removing the script doesn't unload it, so tell a running Pixel to stop.
+    w.fbq?.("consent", "revoke");
     document.getElementById(SCRIPT_ID)?.remove();
     clearMetaCookies();
     return;
@@ -70,6 +72,7 @@ function applyChoice(choice: AnalyticsChoice | null) {
     document.head.appendChild(script);
   }
 
+  w.fbq!("consent", "grant");
   w.fbq!("init", id);
   w.fbq!("track", "PageView");
 }

@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { clsx } from "clsx";
-import { CONSENT_CHANGED, CONSENT_KEY, readAnalyticsChoice } from "@/lib/analytics/consent";
+import { useCookieChoiceMade } from "@/lib/analytics/use-cookie-choice";
 import { NEWSLETTER } from "@/lib/constants/newsletter";
 import { isBookingPage } from "@/lib/newsletter/popup-pages";
 import { NewsletterForm } from "./newsletter-form";
@@ -17,27 +17,9 @@ export function NewsletterPopup() {
   // Toggled one frame after mount so the CSS transition plays.
   const [visible, setVisible] = useState(false);
   // Wait for the cookie banner to be answered so the two never overlap.
-  const [cookieChoiceMade, setCookieChoiceMade] = useState(false);
+  const cookieChoiceMade = useCookieChoiceMade();
   const dialogRef = useRef<HTMLDivElement>(null);
   const onBookingPage = isBookingPage(usePathname());
-
-  useEffect(() => {
-    const check = () => {
-      try {
-        if (readAnalyticsChoice(localStorage.getItem(CONSENT_KEY))) setCookieChoiceMade(true);
-      } catch {
-        // localStorage unavailable, wait for the in-tab event instead.
-      }
-    };
-    const onChoice = () => setCookieChoiceMade(true);
-    check();
-    window.addEventListener(CONSENT_CHANGED, onChoice);
-    window.addEventListener("storage", check);
-    return () => {
-      window.removeEventListener(CONSENT_CHANGED, onChoice);
-      window.removeEventListener("storage", check);
-    };
-  }, []);
 
   useEffect(() => {
     const preview = new URLSearchParams(window.location.search).get("newsletter") === "preview";

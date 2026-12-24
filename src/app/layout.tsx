@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ChatWidget } from "@/components/marketing/chat-widget";
+import { MobileBookBar } from "@/components/booking/mobile-book-bar";
 import { GoogleAnalytics } from "@/components/marketing/google-analytics";
 import { MetaPixel } from "@/components/marketing/meta-pixel";
 import { ConversionTracking } from "@/components/marketing/conversion-tracking";
@@ -97,6 +98,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main style={{ paddingTop: 40 }}>{children}</main>
         <Footer />
+        <MobileBookBar />
         <NewsletterPopup />
         <ChatWidget />
         <GoogleAnalytics />

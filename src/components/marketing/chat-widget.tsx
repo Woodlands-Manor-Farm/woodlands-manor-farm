@@ -1,6 +1,8 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import { clsx } from "clsx";
+import { useCalendarInView } from "@/components/booking/use-calendar-in-view";
 import { NEWSLETTER } from "@/lib/constants/newsletter";
 
 /**
@@ -11,6 +13,7 @@ import { NEWSLETTER } from "@/lib/constants/newsletter";
  */
 export function ChatWidget() {
   const [activated, setActivated] = useState(false);
+  const calendarInView = useCalendarInView();
 
   const openChat = useCallback(() => {
     const id = NEWSLETTER.brevoConversationsId;
@@ -48,7 +51,11 @@ export function ChatWidget() {
       type="button"
       aria-label="Open live chat"
       onClick={openChat}
-      className="fixed bottom-6 right-6 z-[500] flex h-14 w-14 items-center justify-center rounded-full bg-[var(--color-violet)] text-white shadow-[0_6px_20px_rgba(0,0,0,0.25)] transition-transform hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-violet)]"
+      className={clsx(
+        // On phones: sit above the booking bar, and step aside for the calendar.
+        "fixed bottom-[92px] right-4 z-[180] h-14 w-14 items-center justify-center rounded-full bg-[var(--color-violet)] text-white shadow-[0_6px_20px_rgba(0,0,0,0.25)] transition-transform hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-violet)] md:bottom-6 md:right-6 md:z-[500] md:flex",
+        calendarInView ? "hidden" : "flex",
+      )}
     >
       <svg
         width="26"

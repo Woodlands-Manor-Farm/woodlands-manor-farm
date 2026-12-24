@@ -15,7 +15,7 @@ export default function Page() {
       eyebrow="Woodlands Manor Farm · Legal"
       title="Privacy"
       titleAccent="policy"
-      lastUpdated="September 2026"
+      lastUpdated="December 2026"
       intro={
         <p style={{ marginBottom: 32 }}>
           Woodlands Manor Farm Holidays Ltd (company number 13474637, registered office 79 Higher
@@ -126,15 +126,22 @@ export default function Page() {
                 <li>
                   <strong>Google</strong>, we use Google Analytics (GA4) to understand how
                   visitors use the site (such as pages viewed, device type and approximate
-                  location from IP), which helps us improve it. It loads and sets cookies only if you accept analytics. We
+                  location from IP), which helps us improve it. It loads and sets cookies only if you choose &ldquo;Accept&rdquo; in the cookie banner. We
                   also use Google Search Console, which reports how the site performs in Google
                   Search and does not track individual visitors on this site. Data may be
                   processed by Google outside the UK under appropriate safeguards.
                 </li>
+                <li>
+                  <strong>Meta (Facebook and Instagram)</strong>, we use the Meta Pixel to measure
+                  and improve our advertising. It tells Meta about page visits and actions such as
+                  checking availability, contacting us or submitting a form on this site, and Meta
+                  may link this to your Facebook or Instagram account. It loads and sets cookies
+                  only if you choose &ldquo;Accept&rdquo; in the cookie banner. Data may be
+                  processed by Meta outside the UK under appropriate safeguards.
+                </li>
               </ul>
               <p>
-                We do not sell your personal data. Aside from Google Analytics (above), we do not
-                run advertising or retargeting trackers (no Meta Pixel or similar) on this site.
+                We do not sell your personal data.
               </p>
             </>
           ),
@@ -191,7 +198,7 @@ export default function Page() {
               <p>This website uses cookies and local browser storage:</p>
               <ul>
                 <li>
-                  We remember your analytics choice in local storage for 180 days. We also
+                  We remember your cookie choice in local storage for 180 days. We also
                   remember newsletter popup dismissals and confirmation requests to avoid
                   repeatedly showing the signup prompt.
                 </li>
@@ -205,11 +212,15 @@ export default function Page() {
                   statistics; this does not use cookies or track individuals.
                 </li>
                 <li>
-                  Google Analytics (GA4) loads only after you choose &ldquo;Accept
-                  analytics&rdquo;. It uses cookies such as _ga to measure page visits and
+                  Google Analytics (GA4) loads only after you choose &ldquo;Accept&rdquo;. It uses cookies such as _ga to measure page visits and
                   returning visitors. Choose &ldquo;Necessary only&rdquo; to decline. You can
                   withdraw consent using Cookie settings in the footer; this stops analytics
                   and clears its cookies on this site.
+                </li>
+                <li>
+                  The Meta Pixel also loads only after you choose &ldquo;Accept&rdquo;. It uses
+                  cookies such as _fbp and _fbc to measure our advertising. Declining or
+                  withdrawing consent works in the same way.
                 </li>
               </ul>
             </>

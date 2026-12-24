@@ -1,4 +1,6 @@
-export const CONSENT_KEY = "wmf-analytics-choice";
+// v2: the banner now names Meta as well as Google Analytics, so choices made
+// under the old wording are asked again.
+export const CONSENT_KEY = "wmf-cookie-choice-v2";
 export const CONSENT_EVENT = "wmf-cookie-settings";
 /** Fired in-tab when the visitor makes or changes their cookie choice. */
 export const CONSENT_CHANGED = "wmf-consent-changed";
