@@ -3,14 +3,14 @@ import { ListingPage } from "@/components/listing/listing-page";
 import { YURT_CARDS } from "@/lib/data/listing-content";
 
 export const metadata: Metadata = {
-  title: "Glamping Yurts in Cornwall, Luxury Mongolian Yurts near Bude",
+  title: "Glamping Yurts in Cornwall, Luxury Mongolian Yurts, Bude",
   description:
-    "Luxury glamping in Cornwall, two authentic hand-crafted Mongolian yurts at Woodlands Manor Farm near Bude. Super-king bed and two singles, high-end wood burner, private kitchen and bathroom, dogs welcome, open all year, with access to the heated indoor pool. Sleeps 4 each.",
+    "Luxury glamping in Cornwall, two authentic hand-crafted Mongolian yurts at Woodlands Manor Farm in Bude. Super-king bed and two singles, high-end wood burner, private kitchen and bathroom, dogs welcome, open all year, with access to the heated indoor pool. Sleeps 4 each.",
   alternates: { canonical: "/yurts/" },
   openGraph: {
     title: "Glamping Yurts in Cornwall, Woodlands Manor Farm, Bude",
     description:
-      "Authentic Mongolian glamping near Bude, North Cornwall, Budhyn & Fenton yurts with wood burners, private kitchens and bathrooms, and heated indoor pool access. Open all year.",
+      "Authentic Mongolian glamping in Bude, North Cornwall, Budhyn & Fenton yurts with wood burners, private kitchens and bathrooms, and heated indoor pool access. Open all year.",
     images: ["/images/budhyn-yurt/budhyn-exterior-hero.jpg"],
   },
 };

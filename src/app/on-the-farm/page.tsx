@@ -248,7 +248,7 @@ export default function Page() {
           },
           {
             q: "Where is the farm?",
-            a: "Woodlands Manor Farm is in the Coombe Valley near Bude, North Cornwall, two miles from the coast and some of Cornwall's best beaches.",
+            a: "Woodlands Manor Farm is in the Coombe Valley, Bude, North Cornwall, two miles from the coast and some of Cornwall's best beaches.",
           },
           {
             q: "How do I book a farm stay in Cornwall?",

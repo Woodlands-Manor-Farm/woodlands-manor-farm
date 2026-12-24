@@ -75,7 +75,7 @@ const EXPERIENCES: Experience[] = [
 export const metadata: Metadata = {
   title: "Exclusive-Use Hire & Farm Experiences in Cornwall",
   description:
-    "Hire the whole of Woodlands Manor Farm exclusively for a big family reunion, milestone birthday or celebration near Bude, Cornwall, seven cottages and two yurts with pool and games room, plus guest experiences like the Feed the Animals tour, pony sessions and surfing.",
+    "Hire the whole of Woodlands Manor Farm exclusively for a big family reunion, milestone birthday or celebration in Bude, Cornwall, seven cottages and two yurts with pool and games room, plus guest experiences like the Feed the Animals tour, pony sessions and surfing.",
   alternates: { canonical: "/experiences-weddings-events/" },
 };
 

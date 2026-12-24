@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Holiday Cottages in Bude, Cornwall, Woodlands Manor Farm",
     description:
-      "Seven cottages and two yurts on a Cornish farm near Bude, with heated indoor pool, games room and animals. Book direct, no fees.",
+      "Seven cottages and two yurts on a Cornish farm in Bude, with heated indoor pool, games room and animals. Book direct, no fees.",
     images: ["/images/cottages/9792dd1b5f66d139.jpg"],
   },
 };

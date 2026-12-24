@@ -78,7 +78,7 @@ export function HeroCarousel() {
 
       <div className={styles.heroContent}>
         <p className={styles.heroEyebrow}>
-          Holiday cottages &amp; yurts in Bude, Cornwall
+          Holiday cottages &amp; yurts · Bude, Cornwall
         </p>
         <h1 className={styles.heroHeadline}>
           Wake up on a <em>Cornish farm.</em>

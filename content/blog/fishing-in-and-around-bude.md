@@ -33,7 +33,7 @@ Woodlands Manor Farm understands the needs of anglers and ensures that your fish
 
 ### Why Choose Woodlands Manor Farm?
 
--   Our [farm cottages](/ "farm cottages near Bude") provide stunning panoramic views, allowing you to immerse yourself in the natural beauty of Bude.
+-   Our [farm cottages](/ "farm cottages in Bude") provide stunning panoramic views, allowing you to immerse yourself in the natural beauty of Bude.
 -   Woodlands Manor Farm offers a range of all-weather facilities, ensuring your comfort and enjoyment throughout your stay.
 -   Enjoy the personal touches of our accommodations, including wood-burning stoves, luxury bed linen, and welcome goodies.
 -   We pride ourselves on delivering a farm [self-catering holiday cottage](/ "self catering holiday cottages Bude") experience, combining comfort, convenience, and a touch of luxury.

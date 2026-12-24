@@ -99,6 +99,6 @@ Plenty. Christmas markets and village fayres, the festive weekend at The Castle,
 
 ## Plan your pre-Christmas escape
 
-December stays are popular and our cottages do book up, so it is worth planning ahead, especially if you need several cottages together for a larger group. Take a look at our current [special offers](/special-offers/), browse our [festive holiday cottages and yurts near Bude](/bude-holiday-cottages/) to find the right fit for your group, and [book direct with us](/holiday-cottage-direct-booking-woodlands-cornwall/) for the best rate with no booking fees.
+December stays are popular and our cottages do book up, so it is worth planning ahead, especially if you need several cottages together for a larger group. Take a look at our current [special offers](/special-offers/), browse our [festive holiday cottages and yurts in Bude](/bude-holiday-cottages/) to find the right fit for your group, and [book direct with us](/holiday-cottage-direct-booking-woodlands-cornwall/) for the best rate with no booking fees.
 
 Gather your family and friends, and let us get the decorations up ready for you. We cannot wait to welcome you for a festive pre-Christmas celebration at Woodlands.
