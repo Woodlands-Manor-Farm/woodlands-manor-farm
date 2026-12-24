@@ -2,8 +2,11 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { clsx } from "clsx";
+import { CONSENT_CHANGED, CONSENT_KEY, readAnalyticsChoice } from "@/lib/analytics/consent";
 import { NEWSLETTER } from "@/lib/constants/newsletter";
+import { isBookingPage } from "@/lib/newsletter/popup-pages";
 import { NewsletterForm } from "./newsletter-form";
 
 const DISMISSED_KEY = "wmf-newsletter-dismissed-at";
@@ -13,13 +16,35 @@ export function NewsletterPopup() {
   const [open, setOpen] = useState(false);
   // Toggled one frame after mount so the CSS transition plays.
   const [visible, setVisible] = useState(false);
+  // Wait for the cookie banner to be answered so the two never overlap.
+  const [cookieChoiceMade, setCookieChoiceMade] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
+  const onBookingPage = isBookingPage(usePathname());
+
+  useEffect(() => {
+    const check = () => {
+      try {
+        if (readAnalyticsChoice(localStorage.getItem(CONSENT_KEY))) setCookieChoiceMade(true);
+      } catch {
+        // localStorage unavailable, wait for the in-tab event instead.
+      }
+    };
+    const onChoice = () => setCookieChoiceMade(true);
+    check();
+    window.addEventListener(CONSENT_CHANGED, onChoice);
+    window.addEventListener("storage", check);
+    return () => {
+      window.removeEventListener(CONSENT_CHANGED, onChoice);
+      window.removeEventListener("storage", check);
+    };
+  }, []);
 
   useEffect(() => {
     const preview = new URLSearchParams(window.location.search).get("newsletter") === "preview";
     if (!NEWSLETTER.enabled && !preview) return;
 
     if (!preview) {
+      if (onBookingPage || !cookieChoiceMade) return;
       try {
         if (localStorage.getItem(REQUESTED_KEY)) return;
         const dismissedAt = Number(localStorage.getItem(DISMISSED_KEY) ?? 0);
@@ -31,8 +56,12 @@ export function NewsletterPopup() {
     }
 
     const timer = setTimeout(() => setOpen(true), preview ? 500 : NEWSLETTER.popupDelayMs);
-    return () => clearTimeout(timer);
-  }, []);
+    return () => {
+      clearTimeout(timer);
+      setOpen(false);
+      setVisible(false);
+    };
+  }, [onBookingPage, cookieChoiceMade]);
 
   useEffect(() => {
     if (!open) return;
