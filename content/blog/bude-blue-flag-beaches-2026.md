@@ -46,7 +46,7 @@ There is one part of the award, though, that the town cannot control on its own:
 
 ![Colourful beach huts and golden sand at Summerleaze Beach, Bude, on a sunny summer day](/images/blog/bude-blue-flag-beaches-2026/summerleaze-beach-huts.webp)
 
-Right on the edge of town, **Summerleaze** is the beach most people picture when they think of Bude, and it was even [voted one of the UK's top 50 beaches](/summerleaze-beach-top-20-uk-beach-l/). At low tide it opens out into a huge expanse of golden sand, framed by dramatic layered rocks and a row of cheerful, candy-coloured beach huts.
+Right on the edge of town, **Summerleaze** is the beach most people picture when they think of Bude, and it has been named [The Times' Beach of the Year 2026](/summerleaze-beach-bude-beach-of-the-year-2026/). At low tide it opens out into a huge expanse of golden sand, framed by dramatic layered rocks and a row of cheerful, candy-coloured beach huts.
 
 Its crowning glory is the [**Bude Sea Pool**](https://www.budeseapool.org/), a semi-natural tidal pool tucked beneath the cliffs. Filled and refreshed by the sea, it offers a calmer place to swim and paddle away from the Atlantic surf, and it is a firm favourite with families and [wild swimmers](/wild-swimming-delights-near-woodlands-manor-farm/) alike. Lifeguards patrol in the main season, there is parking close by, and the shops and cafés of Bude are a short stroll away, which makes it a brilliant all-day base. It is the easiest of the three for a relaxed [family beach day](/top-10-reasons-why-bude-is-perfect-for-family-holidays-in-cornwall/).
 
