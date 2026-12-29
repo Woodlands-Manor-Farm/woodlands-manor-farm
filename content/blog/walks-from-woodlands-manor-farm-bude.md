@@ -47,8 +47,6 @@ If you only do one longer walk, make it this one. The path runs down the valley 
 
 It's hilly and can be muddy, and the way home is uphill, so allow a little longer coming back.
 
-![North Cornwall beach with sea thrift in bloom near Bude](/images/bude/beach-duckpool-thrift.jpg)
-
 ## 4. The Lee Wood circular
 
 A good choice if you don't like retracing your steps. Follow the lane past Lee Barton Farm to the bottom of the valley, then walk beside the stream through Lee Wood. Country lanes bring you back past Forda Farm. Do watch for traffic on the lanes.
@@ -62,6 +60,8 @@ Visit Bude has [step-by-step directions for the Stowe Woods loop](https://www.vi
 ## 6. All the way to Crooklets Beach
 
 This is the big one. Walk down to Duckpool, then turn south along the South West Coast Path, past Sandymouth and Northcott Mouth, to Crooklets Beach in Bude.
+
+![Sea thrift in bloom above a sandy beach in Bude](/images/bude/beach-duckpool-thrift.jpg)
 
 It's about 11 miles there and back, with some steep climbs. For a gentler day, walk one way, which is about 5½ miles, have lunch in Bude and take a taxi home.
 
