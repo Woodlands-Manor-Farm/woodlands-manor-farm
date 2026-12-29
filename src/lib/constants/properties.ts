@@ -80,7 +80,7 @@ export const PROPERTIES: Property[] = [
     type: "cottage",
     sleeps: 4,
     bedrooms: 2,
-    shortDescription: "Single-storey conversion with valley views and freestanding bath.",
+    shortDescription: "Single-storey conversion with valley views and freestanding jacuzzi bath.",
     href: "/the-stables/",
     heroImage: "/images/the-stables/stables-exterior-pond.jpg",
     superControlId: "565803",

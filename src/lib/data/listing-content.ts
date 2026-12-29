@@ -50,7 +50,7 @@ export const COTTAGE_CARDS: PropertyCardData[] = [
   {
     href: "/the-stables/",
     name: "The Stables",
-    desc: "Characterful and luxurious, open-plan living with a breathtaking valley view from the stone patio. Two bedrooms each with ensuite, and a freestanding bath in the master.",
+    desc: "Characterful and luxurious, open-plan living with a breathtaking valley view from the stone patio. Two bedrooms each with ensuite, and a freestanding jacuzzi bath in the master.",
     img: "/images/the-stables/stables-exterior-pond.jpg",
     alt: "The Stables, light open-plan lounge",
     tags: [{ label: "Sleeps 4" }, { label: "Valley view" }],

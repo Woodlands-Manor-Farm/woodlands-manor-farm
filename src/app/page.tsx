@@ -75,7 +75,7 @@ const STAYS = [
     href: "/the-stables/",
     name: "The Stables",
     type: "Converted · Sleeps 4 + cots",
-    detail: "Valley view · Freestanding bath",
+    detail: "Valley view · Freestanding jacuzzi bath",
     img: "/images/the-stables/stables-patio.jpg",
     alt: "The Stables patio with dining and valley views",
   },
