@@ -84,6 +84,13 @@ const WALKS: Place[] = [
       "Start in our field with the big barn and walk diagonally to the far-left corner. Go through the little metal gate hidden in the hedge and turn left onto the lane. Take the first lane left, signposted Kilkhampton, and follow it for about ½ mile to Sanctuary Farm on the right. Turn right down the farm track, past the farm and cottages, to a gate with footpath markers. Follow the markers all the way; they bring you out behind a cottage in the hamlet of Coombe. Cross the ford using the little footbridge and follow the lane to a junction. Turn left, then immediately right, signed to Duckpool, and follow the lane down to the beach. To return: retrace your steps up from the beach and back through Coombe; once over the ford, turn left past a cottage and stay on the lane (rather than the footpath), up the hill through open farmland, past Endslee Farm, over a cattle grid, and on to Lee Barton Farm. At the T-junction bear right and continue until you reach the little metal gate in our field. About an hour each way, a little more coming back, as it’s uphill!",
   },
   {
+    name: "Lee Wood Circular",
+    meta: "From the farm · ≈ 4 miles · Around 2 hours",
+    body: "A circular walk down into the Coombe Valley and through Lee Wood beside the stream, on the opposite side of the valley from Stowe Woods. The way back is along country lanes.",
+    directions:
+      "Walk along the lane from the farm past Lee Barton Farm and down to the bottom of the hill. Just before the ford at Coombe, take the signposted footpath on the right, which leads through the wood beside the stream. At the fork, climb over the stile and take the left-hand path, which eventually brings you out on a lane. Turn right up the hill, passing Forda Farm. At the T-junction turn left and follow the road for about a mile back to Woodlands. Take care of traffic on the lanes.",
+  },
+  {
     name: "Bude Canal & Widemouth Bay",
     meta: "Easy · Mostly flat",
     body: "An easy, mostly-flat walk along the canal path, with a café and wildlife centre at the far end for the obligatory cup of tea and slice of cake. To make it a circular walk, follow the sign along the canal to the Widemouth Bay coastal path via the community woodlands, then at Widemouth turn right along the coast road following signs back into Bude. We have a copy of this walk in the office.",

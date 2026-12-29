@@ -43,6 +43,12 @@ const WALK_GROUPS: { heading: string; walks: Walk[] }[] = [
         link: { href: WALKS_HREF, label: "Directions from the farm" },
       },
       {
+        name: "Lee Wood circular",
+        meta: "About 4 miles · Around 2 hours · Woodland and quiet lanes",
+        body: "Follow the lane down past Lee Barton to the bottom of the valley, then walk beside the stream through Lee Wood. Quiet country lanes bring you back past Forda Farm.",
+        link: { href: WALKS_HREF, label: "Directions from the farm" },
+      },
+      {
         name: "Stowe Woods circular",
         meta: "About 5 miles · 2½ to 3 hours · Hilly, muddy after rain",
         body: "Walk down the valley to Coombe, with its ford, old mill and thatched cottages, then climb past Stowe Barton and loop back through Stowe Woods. Phone signal is patchy in the valley, so save your map before you go.",
