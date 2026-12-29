@@ -17,6 +17,7 @@ type Walk = {
   meta: string;
   body: string;
   link: { href: string; label: string };
+  secondLink?: { href: string; label: string };
 };
 
 const WALK_GROUPS: { heading: string; walks: Walk[] }[] = [
@@ -34,6 +35,26 @@ const WALK_GROUPS: { heading: string; walks: Walk[] }[] = [
         meta: "About an hour each way · Hilly, can be muddy",
         body: "Follow the valley down through the hamlet of Coombe to our nearest beach, a wild little cove where you can join the South West Coast Path.",
         link: { href: WALKS_HREF, label: "Directions from the farm" },
+      },
+      {
+        name: "Stowe Woods circular",
+        meta: "About 5 miles · 2½ to 3 hours · Hilly, muddy after rain",
+        body: "Walk down the valley to Coombe, with its ford, old mill and thatched cottages, then climb past Stowe Barton and loop back through Stowe Woods. Phone signal is patchy in the valley, so save your map before you go.",
+        link: { href: WALKS_HREF, label: "Directions to Coombe" },
+        secondLink: {
+          href: "https://www.visitbude.info/walks-guides/duckpool-and-coombe-valley/",
+          label: "Visit Bude guide to the woods",
+        },
+      },
+      {
+        name: "Duckpool to Crooklets Beach, Bude",
+        meta: "About 11 miles there and back · A full day · Steep in places",
+        body: "Walk down to Duckpool, then follow the coast path south past Sandymouth and Northcott Mouth to Crooklets Beach. For a shorter day, walk one way (about 5½ miles) and take a taxi home. Stay on the cliff path, as the tide can cut you off on the beaches. Crooklets has a seasonal dog ban.",
+        link: { href: WALKS_HREF, label: "Directions to Duckpool" },
+        secondLink: {
+          href: "https://www.nationaltrust.org.uk/visit/cornwall/sandymouth/sandymouth-to-duckpool-coastal-walk",
+          label: "National Trust guide to the first stretch",
+        },
       },
     ],
   },
@@ -110,8 +131,20 @@ export const metadata: Metadata = {
   alternates: { canonical: "/walking-holidays-bude/" },
 };
 
+function WalkLink({ link }: { link: Walk["link"] }) {
+  const props = { className: styles.inlineLink, style: { fontSize: 14 } };
+  return link.href.startsWith("http") ? (
+    <a href={link.href} target="_blank" rel="noreferrer" {...props}>
+      {link.label}
+    </a>
+  ) : (
+    <Link href={link.href} {...props}>
+      {link.label}
+    </Link>
+  );
+}
+
 function WalkCard({ walk }: { walk: Walk }) {
-  const external = walk.link.href.startsWith("http");
   return (
     <article
       style={{
@@ -128,15 +161,10 @@ function WalkCard({ walk }: { walk: Walk }) {
       <p className={styles.sectionBody} style={{ marginBottom: 12 }}>
         {walk.body}
       </p>
-      {external ? (
-        <a href={walk.link.href} target="_blank" rel="noreferrer" className={styles.inlineLink} style={{ fontSize: 14 }}>
-          {walk.link.label}
-        </a>
-      ) : (
-        <Link href={walk.link.href} className={styles.inlineLink} style={{ fontSize: 14 }}>
-          {walk.link.label}
-        </Link>
-      )}
+      <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 24px" }}>
+        <WalkLink link={walk.link} />
+        {walk.secondLink ? <WalkLink link={walk.secondLink} /> : null}
+      </div>
     </article>
   );
 }
@@ -199,7 +227,7 @@ export default function Page() {
           </section>
         ))}
         <p className={styles.sectionBody} style={{ marginTop: 20 }}>
-          The two long walks are one way, so you will need to arrange a lift or taxi for one end.
+          The two walks for serious walkers are one way, so you will need to arrange a lift or taxi for one end.
         </p>
       </div>
 
