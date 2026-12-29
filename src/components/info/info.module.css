@@ -23,6 +23,15 @@
     rgba(10, 20, 14, 0.65) 100%
   );
 }
+.heroOverlayStrong {
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 20, 14, 0.72) 0%,
+    rgba(10, 20, 14, 0.4) 30%,
+    rgba(10, 20, 14, 0.62) 60%,
+    rgba(10, 20, 14, 0.82) 100%
+  );
+}
 .heroContent {
   position: absolute;
   bottom: 0;

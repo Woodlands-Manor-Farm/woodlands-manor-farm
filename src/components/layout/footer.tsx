@@ -18,6 +18,7 @@ const STAY_LINKS = [
 const EXPLORE_LINKS = [
   { label: "On the Farm", href: "/on-the-farm/" },
   { label: "Experiences", href: "/experiences-weddings-events/" },
+  { label: "Walking holidays", href: "/walking-holidays-bude/" },
   { label: "Things to do", href: "/things-to-do-in-bude/" },
   { label: "Places to eat", href: "/places-to-eat-in-bude/" },
   { label: "Dog friendly", href: "/dog-rules/" },

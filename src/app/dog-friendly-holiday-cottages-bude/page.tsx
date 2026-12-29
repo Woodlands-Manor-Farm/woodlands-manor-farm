@@ -221,7 +221,8 @@ export default function DogFriendlyPage() {
           a 30-minute to 1-hour walk) and the <strong>Stowe Woods circular</strong> (around 2
           hours). Just ask Ruth and Andy when you arrive and we will point you in the right
           direction. There is more in our guide to{" "}
-          <Link href="/beaches-and-walks-near-bude/" style={{ color: "var(--color-violet)" }}>beaches and walks near Bude</Link>{" "}
+          <Link href="/beaches-and-walks-near-bude/" style={{ color: "var(--color-violet)" }}>beaches and walks near Bude</Link>, our{" "}
+          <Link href="/walking-holidays-bude/" style={{ color: "var(--color-violet)" }}>walking holidays</Link>{" "}
           and our round-up of{" "}
           <Link href="/bude-blue-flag-beaches-2026/" style={{ color: "var(--color-violet)" }}>Bude&rsquo;s Blue Flag beaches</Link>.
         </p>

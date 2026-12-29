@@ -28,6 +28,15 @@ const EXPERIENCES: Experience[] = [
     link: { href: "/on-the-farm/", label: "Meet all the animals & watch the video" },
   },
   {
+    img: "/images/farm/meadow-woodlands-sign.jpg",
+    alt: "The Woodland Walk sign and gate at Woodlands Manor Farm",
+    type: "For walkers and groups",
+    name: "Walking holidays",
+    body: "Walk through our woods and down the Coombe Valley to the coast, straight from the farm gate. We welcome walking groups, with a bed each for up to 36.",
+    detail: "All year · Group discounts",
+    link: { href: "/walking-holidays-bude/", label: "See walks and group stays" },
+  },
+  {
     img: "/images/farm/lulu-pony.jpg",
     alt: "Grooming Lulu the mini Shetland pony",
     type: "Outdoors",

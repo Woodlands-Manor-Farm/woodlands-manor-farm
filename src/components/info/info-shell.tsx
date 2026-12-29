@@ -22,17 +22,20 @@ export function InfoHero({
   eyebrow,
   title,
   description,
+  strongOverlay = false,
 }: {
   image: string;
   alt: string;
   eyebrow: string;
   title: React.ReactNode;
   description: string;
+  /** Darkens bright photos so the text stays readable. */
+  strongOverlay?: boolean;
 }) {
   return (
     <section className={styles.hero}>
       <Image src={image} alt={alt} fill priority sizes="100vw" />
-      <div className={styles.heroOverlay} />
+      <div className={cn(styles.heroOverlay, strongOverlay && styles.heroOverlayStrong)} />
       <div className={styles.heroContent}>
         <p className={styles.heroEyebrow}>{eyebrow}</p>
         <h1 className={styles.heroTitle}>{title}</h1>

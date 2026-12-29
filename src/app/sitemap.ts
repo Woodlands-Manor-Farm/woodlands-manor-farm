@@ -11,6 +11,7 @@ const STATIC_PATHS: { path: string; changeFrequency: MetadataRoute.Sitemap[numbe
   { path: "/special-offers/", changeFrequency: "weekly", priority: 0.8 },
   { path: "/experiences-weddings-events/", changeFrequency: "monthly", priority: 0.8 },
   { path: "/dog-friendly-holiday-cottages-bude/", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/walking-holidays-bude/", changeFrequency: "monthly", priority: 0.8 },
   { path: "/reviews/", changeFrequency: "weekly", priority: 0.7 },
   { path: "/about-woodlands-manor-farm-holiday-cottages-with-a-pool/", changeFrequency: "monthly", priority: 0.7 },
   { path: "/woodlands-history/", changeFrequency: "yearly", priority: 0.5 },

@@ -272,7 +272,11 @@ export default function Page() {
         </h2>
         <p className={styles.sectionBody}>
           Two walks start right here on our own 15 acres, and there are beautiful valley and coastal
-          routes close by. <strong>Please close all gates behind you.</strong>
+          routes close by. <strong>Please close all gates behind you.</strong> Planning a walking break?{" "}
+          <Link href="/walking-holidays-bude/" className={styles.inlineLink}>
+            See our walking holidays
+          </Link>
+          .
         </p>
         <PlaceList places={WALKS} />
 
