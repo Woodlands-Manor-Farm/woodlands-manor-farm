@@ -205,8 +205,8 @@ export default function DogFriendlyPage() {
             well-behaved dogs.
           </li>
           <li style={{ marginBottom: 8 }}>
-            <strong>The Coombe Valley down to Duckpool</strong> &ndash; about an hour each way
-            depending on your route, finishing at the wild National Trust cove.
+            <strong>The Coombe Valley down to Duckpool</strong> &ndash; about an hour each
+            way, finishing at the wild National Trust cove.
           </li>
           <li style={{ marginBottom: 8 }}>
             <strong>The coast path to the sea</strong> &ndash; the nearest stretch is a 2-mile walk
