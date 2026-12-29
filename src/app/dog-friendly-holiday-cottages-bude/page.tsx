@@ -205,7 +205,7 @@ export default function DogFriendlyPage() {
             well-behaved dogs.
           </li>
           <li style={{ marginBottom: 8 }}>
-            <strong>The Coombe Valley down to Duckpool</strong> &ndash; anything from 1 to 3 hours
+            <strong>The Coombe Valley down to Duckpool</strong> &ndash; about an hour each way
             depending on your route, finishing at the wild National Trust cove.
           </li>
           <li style={{ marginBottom: 8 }}>
@@ -273,7 +273,7 @@ export default function DogFriendlyPage() {
           },
           {
             q: "Are there dog walks straight from the farm?",
-            a: "Yes. You can walk our own 15-acre woodland (about 30 minutes) and the Coombe Valley down to Duckpool (1 to 3 hours) straight from the gate, with Kilkhampton Common and Stowe Woods a short drive away.",
+            a: "Yes. You can walk our own 15-acre woodland (about 30 minutes) and the Coombe Valley down to Duckpool (about an hour each way) straight from the gate, with Kilkhampton Common and Stowe Woods a short drive away.",
             link: { href: "/beaches-and-walks-near-bude/", label: "See beaches and walks near Bude" },
           },
           {

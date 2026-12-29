@@ -9,7 +9,7 @@ import { SITE } from "@/lib/constants/seo";
 
 /** Guests who can each have their own bed: 30 in the cottages and 6 in the yurts. */
 const OWN_BED_CAPACITY = 36;
-const WALKS_HREF = "/beaches-and-walks-near-bude/";
+const WALKS_HREF = "/beaches-and-walks-near-bude/#walks";
 const GROUP_ENQUIRY = `mailto:${SITE.contact.email}?subject=${encodeURIComponent("Walking group enquiry")}`;
 
 type Walk = {
@@ -28,6 +28,12 @@ const WALK_GROUPS: { heading: string; walks: Walk[] }[] = [
         name: "Our woodland walk",
         meta: "About 30 minutes · One steep stretch",
         body: "Through our own 15 acres of woodland and back over the fields, finishing behind the swimming pool. In April and May the path is lined with bluebells.",
+        link: { href: WALKS_HREF, label: "Directions from the farm" },
+      },
+      {
+        name: "Woodland path to Kilkhampton",
+        meta: "About 50 minutes each way · Woodland paths, one stile",
+        body: "Follow our woodland track past the ford, then cross the stream and carry on through the trees to the village of Kilkhampton. Come back the same way.",
         link: { href: WALKS_HREF, label: "Directions from the farm" },
       },
       {

@@ -267,7 +267,7 @@ export default function Page() {
         </p>
         <PlaceList places={BEACHES} />
 
-        <h2 className={styles.sectionTitle}>
+        <h2 id="walks" className={styles.sectionTitle} style={{ scrollMarginTop: 120 }}>
           Walks from <em>the farm</em>
         </h2>
         <p className={styles.sectionBody}>
