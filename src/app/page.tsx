@@ -183,20 +183,20 @@ const BLOG_FEATURED = {
 
 const BLOG_SECONDARY = [
   {
-    href: "/north-cornwall-christmas-tractor-run-2026/",
-    img: "/images/blog/north-cornwall-christmas-tractor-run-2026/tractor-run-lights.webp",
-    alt: "A tractor covered in colourful Christmas lights on the North Cornwall Charity Christmas Tractor Run",
-    tag: "What's on",
-    title: "North Cornwall Christmas Tractor Run 2026",
-    date: "29 Nov 2026",
+    href: "/walks-from-woodlands-manor-farm-bude/",
+    img: "/images/farm/bluebell-woodland.jpg",
+    alt: "A woodland path through the bluebells at Woodlands Manor Farm, Bude",
+    tag: "Guides",
+    title: "Six Walks in Bude Straight from Our Farm Gate",
+    date: "29 Dec 2026",
   },
   {
-    href: "/christmas-in-bude-2026/",
-    img: "/images/blog/pre-christmas-celebrations-bude/festive-light-trail.webp",
-    alt: "An illuminated festive light trail in the gardens near Bude, North Cornwall",
-    tag: "What's on",
-    title: "Christmas in Bude 2026: What's On",
-    date: "22 Nov 2026",
+    href: "/summerleaze-beach-bude-beach-of-the-year-2026/",
+    img: "/images/bude/summerleaze-summer-beach.jpg",
+    alt: "Summerleaze Beach, Bude, named The Times' Beach of the Year 2026",
+    tag: "Beaches",
+    title: "Summerleaze Beach: The Times' Beach of the Year 2026",
+    date: "6 Dec 2026",
   },
 ];
 
