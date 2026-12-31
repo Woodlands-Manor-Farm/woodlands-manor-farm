@@ -225,8 +225,12 @@ export default function Page() {
           Our favourite <em>walks</em>
         </h2>
         <p className={styles.sectionBody}>
-          From a stroll before breakfast to a full day on the cliffs. Follow the links for the full route, and
-          check the weather and tide times before you set off.
+          From a stroll before breakfast to a full day on the cliffs. For the six that start right at our
+          gate, with step-by-step directions, read our guide to{" "}
+          <Link href="/walks-from-woodlands-manor-farm-bude/" className={styles.inlineLink}>
+            six walks from the farm gate
+          </Link>
+          . Follow the links for the full route, and check the weather and tide times before you set off.
         </p>
         {WALK_GROUPS.map((group) => (
           <section key={group.heading}>
