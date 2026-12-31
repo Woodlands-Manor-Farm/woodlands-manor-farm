@@ -228,6 +228,9 @@ export function PropertyPage({ data }: { data: PropertyPageData }) {
               </div>
             ))}
           </div>
+          <p className={styles.inventoryLink}>
+            <Link href="/holiday-cottage-inventory/">See the full inventory &rarr;</Link>
+          </p>
         </div>
       </section>
 

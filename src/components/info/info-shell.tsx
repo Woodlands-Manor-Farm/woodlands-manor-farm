@@ -10,9 +10,9 @@ const ABOUT_SUBNAV = [
   { href: "/on-the-farm/", label: "On the Farm" },
   { href: "/things-to-do-in-bude/", label: "Things to Do" },
   { href: "/beaches-and-walks-near-bude/", label: "Explore the Area" },
+  { href: "/walks-from-woodlands-manor-farm-bude/", label: "Walks" },
   { href: "/places-to-eat-in-bude/", label: "Places to Eat" },
   { href: "/the-little-extras/", label: "Little Extras" },
-  { href: "/holiday-cottage-inventory/", label: "Inventory" },
   { href: "/dog-rules/", label: "Dog Rules" },
 ];
 
