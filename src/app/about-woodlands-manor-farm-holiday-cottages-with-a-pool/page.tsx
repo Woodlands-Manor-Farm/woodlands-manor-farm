@@ -80,6 +80,23 @@ export default function AboutPage() {
             under 16 must be accompanied by an adult. We email a full set of pool safety rules
             before you arrive, so everyone knows the score before the first swim.
           </p>
+          <p className={styles.eyebrow} style={{ marginTop: 24 }}>Pool at a glance</p>
+          <ul style={{ margin: "10px 0 0", padding: 0, listStyle: "none" }}>
+            {[
+              ["Indoor & heated", "a warm 30°C all year round"],
+              ["Open every day", "8am to 8pm, 365 days a year"],
+              ["Free for all guests", "all 7 cottages & both yurts, no booking or time slots"],
+              ["1.8m at the deepest", "under-16s accompanied; full safety rules sent before you arrive"],
+              ["Right on site", "a short stroll from your cottage, with parking"],
+            ].map(([t, d]) => (
+              <li
+                key={t}
+                style={{ padding: "10px 0", borderBottom: "1px solid rgba(127,151,137,0.18)", fontSize: 15, lineHeight: 1.6 }}
+              >
+                <strong>{t}</strong> &mdash; {d}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
